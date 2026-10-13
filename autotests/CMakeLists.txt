@@ -40,7 +40,6 @@ ecm_add_tests(
     kconfignokdehometest.cpp
     kconfigtest.cpp
     kdesktopfiletest.cpp
-    test_kconf_update.cpp
     ksharedconfig_in_global_object.cpp
     dbussanitizertest.cpp
     qiodevicetest.cpp
@@ -48,7 +47,14 @@ ecm_add_tests(
     LINK_LIBRARIES KF6::ConfigCore Qt6::Test Qt6::Concurrent Qt6::CorePrivate
 )
 
-add_dependencies(test_kconf_update kconf_update)
+if (NOT ANDROID AND NOT IOS)
+    ecm_add_tests(
+        test_kconf_update.cpp
+        LINK_LIBRARIES KF6::ConfigCore Qt6::Test Qt6::Concurrent Qt6::CorePrivate
+    )
+
+    add_dependencies(test_kconf_update kconf_update)
+endif()
 
 if(TARGET Qt6::Gui)
 
