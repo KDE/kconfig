@@ -55,7 +55,7 @@ void KDesktopFileTest::testRead()
     QCOMPARE(df.readMimeTypes(), QStringList() << QString::fromLatin1("text/plain") << QString::fromLatin1("image/png"));
     QVERIFY(!df.hasLinkType());
     QCOMPARE(df.fileName(), QFileInfo(fileName).canonicalFilePath());
-    QCOMPARE(df.readUrl(), QStringLiteral("file:///tmp/value"));
+    QCOMPARE(df.readUrl(), QStringLiteral("file:///tmp/$TESTVAR"));
 }
 
 void KDesktopFileTest::testReadLocalized_data()
