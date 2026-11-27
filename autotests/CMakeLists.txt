@@ -64,6 +64,7 @@ ecm_add_tests(
     kconfigguitest.cpp
     kconfigloadertest.cpp
     kconfigskeletontest.cpp
+    krecentfilesmodeltest.cpp
     kstandardshortcuttest.cpp
     LINK_LIBRARIES KF6::ConfigGui Qt6::Test
 )

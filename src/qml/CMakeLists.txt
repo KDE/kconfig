@@ -13,6 +13,7 @@ set_target_properties(KF6ConfigQml PROPERTIES
 )
 
 target_sources(KF6ConfigQml PRIVATE
+    krecentfilesmodelqml.cpp
     kconfigpropertymap.cpp
     kwindowstatesaverquick.cpp
     types.cpp
