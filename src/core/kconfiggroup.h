@@ -114,7 +114,27 @@ public:
      */
     bool exists() const;
 
+#if KCONFIGCORE_BUILD_DEPRECATED_SINCE(6, 33)
+    KCONFIGCORE_DEPRECATED_VERSION(6, 33, "Use syncNow() or syncLater()")
     bool sync() override;
+#endif
+
+    /*!
+     * Writes all pending changes in the containing config to disk synchronously
+     * and returns whether it succeeded.
+     * \since 6.33
+     */
+    bool syncNow();
+
+    /*!
+     * Writes all pending changes in the containing config to disk on a
+     * background thread and returns immediately.
+     *
+     * Without a running event loop, this writes synchronously.
+     * See KConfig::syncLater() for details.
+     * \since 6.33
+     */
+    void syncLater();
 
     void markAsClean() override;
 
@@ -352,7 +372,7 @@ public:
      * Writes \a key and \a value to the configuration object with the given \a pFlags.
      *
      * Changes to the file will only be synced with
-     * KConfig::reparseConfiguration() or KConfigBase::sync().
+     * KConfig::reparseConfiguration() or syncNow().
      * \sa readEntry(), writeXdgListEntry(), deleteEntry()
      */
     void writeEntry(const QString &key, const QVariant &value, WriteConfigFlags pFlags = Normal);
@@ -618,6 +638,7 @@ protected:
     const KConfigGroup groupImpl(const QString &groupName) const override;
     void deleteGroupImpl(const QString &groupName, WriteConfigFlags flags) override;
     bool isGroupImmutableImpl(const QString &groupName) const override;
+    void virtual_hook(int id, void *data) override;
 
 private:
     QExplicitlySharedDataPointer<KConfigGroupPrivate> d;

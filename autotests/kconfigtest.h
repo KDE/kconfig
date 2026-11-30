@@ -81,11 +81,17 @@ private Q_SLOTS:
     void testLocaleConfig();
     void testLocaleConfigWithOverrideLanguage();
     void testDirtyAfterRevert();
+    void testSyncLater();
+    void testSyncLaterWithoutEventLoop();
+    void testSyncLaterFromOtherThread();
+    void testSyncLaterOrdering();
+    void testSyncThroughKConfigBase();
     void testKdeGlobals();
     void testLocalDeletion();
     void testNewlines();
     void testXdgListEntry();
     void testNotify();
+    void testSyncNowAfterSyncLaterNotifiesOnce();
     void testNotifyIllegalObjectPath();
     void testKAuthorizeEnums();
 
