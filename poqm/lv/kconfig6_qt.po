@@ -4,25 +4,25 @@
 #
 # Aleksejs Zosims <locale@aleksejs.id.lv>, 2007.
 # Maris Nartiss <maris.kde@gmail.com>, 2007, 2008.
-# SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2024, 2026 Toms Trasuns <toms.trasuns@posteo.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: kwriteconfig\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-04-11 02:17+0000\n"
-"PO-Revision-Date: 2024-05-28 13:36+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-11-25 21:57+0200\n"
+"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.02.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
 "X-Qt-Contexts: true\n"
 
-#: core/kconfig.cpp:1090
+#: core/kconfig.cpp:1208
 msgctxt "KConfig|"
 msgid "Please contact your system administrator."
 msgstr "Lūdzu, sazinieties ar savu sistēmas administratoru."
@@ -1034,12 +1034,12 @@ msgstr "Mainīgā tips"
 #: kreadconfig/kreadconfig.cpp:55
 msgctxt "main|"
 msgid "Dump all entries"
-msgstr ""
+msgstr "Izmest visus ierakstus"
 
 #: kreadconfig/kreadconfig.cpp:56
 msgctxt "main|"
 msgid "Dump default values of all entries"
-msgstr ""
+msgstr "Izmest visu ierakstu noklusējuma vērtības"
 
 #: kreadconfig/kreadconfig.cpp:59
 msgctxt "main|"
@@ -1047,6 +1047,8 @@ msgid ""
 "Include globals; by default, the global config files are not read if a file "
 "is specified"
 msgstr ""
+"Iekļaut globālās vērtības. Pēc noklusējuma globālās konfigurācijas datnes "
+"netiek lasītas, ja ir precizēta datne."
 
 #: kreadconfig/kreadconfig.cpp:92 kreadconfig/kwriteconfig.cpp:71
 msgctxt "main|"
@@ -1071,7 +1073,7 @@ msgstr "Ja ieslēgts dzēst paredzēto atslēgu"
 #: kreadconfig/kwriteconfig.cpp:37
 msgctxt "notify|"
 msgid "Notify applications of the change"
-msgstr ""
+msgstr "Par izmaiņām informēt programmas"
 
 #: kreadconfig/kwriteconfig.cpp:38
 msgctxt "main|"
