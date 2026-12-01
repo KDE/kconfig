@@ -1244,7 +1244,23 @@ bool KConfigPrivate::canWriteEntry(const QString &group, QAnyStringView key, boo
     return true;
 }
 
-void KConfigPrivate::putData(const QString &group, const char *key, const QByteArray &value, KConfigBase::WriteConfigFlags flags, bool expand)
+void KConfigPrivate::putData(const QString &groupName, QAnyStringView key, const QByteArray &value, KConfigBase::WriteConfigFlags flags, bool expand)
+{
+    key.visit([&, this](auto key) {
+        using T = std::decay_t<decltype(key)>;
+        if constexpr (std::is_same_v<T, QStringView>) {
+            putDataImpl(groupName, static_cast<QStringView>(key).toUtf8(), value, flags, expand);
+        }
+        if constexpr (std::is_same_v<T, QLatin1StringView>) {
+            putDataImpl(groupName, QByteArray(static_cast<QLatin1StringView>(key)), value, flags, expand);
+        }
+        if constexpr (std::is_same_v<T, QUtf8StringView>) {
+            putDataImpl(groupName, QByteArray(static_cast<QUtf8StringView>(key)), value, flags, expand);
+        }
+    });
+}
+
+void KConfigPrivate::putDataImpl(const QString &group, const QByteArray &key, const QByteArray &value, KConfigBase::WriteConfigFlags flags, bool expand)
 {
     KEntryMap::EntryOptions options = convertToOptions(flags);
 

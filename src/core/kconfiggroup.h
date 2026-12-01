@@ -15,6 +15,7 @@
 
 #include <kconfigcore_export.h>
 
+#include <QAnyStringView>
 #include <QExplicitlySharedDataPointer>
 #include <QStringList>
 #include <QVariant>
@@ -220,27 +221,23 @@ public:
      * \sa writeEntry(), deleteEntry(), hasKey()
      */
     template<typename T>
-    T readEntry(const QString &key, const T &aDefault) const
-    {
-        return readEntry(key.toUtf8().constData(), aDefault);
-    }
-    /*!
-     * \overload readEntry<T>(const QString&, const T&) const
-     * The \a key name will be encoded in UTF-8.
-     */
-    template<typename T>
-    T readEntry(const char *key, const T &aDefault) const;
+    T readEntry(QAnyStringView key, const T &aDefault) const;
+
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
+    QVariant readEntry(const QString &key, const QVariant &aDefault) const;
+    QVariant readEntry(const char *key, const QVariant &aDefault) const;
+#endif
 
     /*!
      * Reads the value of an entry specified by \a key in the current group, returning \a aDefault value if the key is not found.
      * \sa writeEntry(), deleteEntry(), hasKey()
      */
-    QVariant readEntry(const QString &key, const QVariant &aDefault) const;
-    /*!
-     * \overload readEntry(const QString&, const QVariant&) const
-     * The \a key name will be encoded in UTF-8.
-     */
-    QVariant readEntry(const char *key, const QVariant &aDefault) const;
+    QVariant readEntry(QAnyStringView key, const QVariant &aDefault) const;
+
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
+    QString readEntry(const QString &key, const QString &aDefault) const;
+    QString readEntry(const char *key, const QString &aDefault) const;
+#endif
 
     /*!
      * Reads the string value of an entry specified by \a key in the current group, returning \a aDefault value if the key is not found.
@@ -248,22 +245,22 @@ public:
      * If you want to read a path, use readPathEntry().
      * \sa readPathEntry(), writeEntry(), deleteEntry(), hasKey()
      */
-    QString readEntry(const QString &key, const QString &aDefault) const;
-    /*!
-     * \overload readEntry(const QString&, const QString&) const
-     * The \a key name will be encoded in UTF-8.
-     */
-    QString readEntry(const char *key, const QString &aDefault) const;
+    QString readEntry(QAnyStringView key, const QString &aDefault) const;
+
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
+    QString readEntry(const QString &key, const char *aDefault = nullptr) const;
+    QString readEntry(const char *key, const char *aDefault = nullptr) const;
+#endif
 
     /*!
-     * \overload readEntry(const QString&, const QString&) const
+     * \overload
      */
-    QString readEntry(const QString &key, const char *aDefault = nullptr) const;
-    /*!
-     * \overload readEntry(const QString&, const QString&) const
-     * The \a key name will be encoded in UTF-8.
-     */
-    QString readEntry(const char *key, const char *aDefault = nullptr) const;
+    QString readEntry(QAnyStringView key, const char *aDefault = nullptr) const;
+
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
+    QVariantList readEntry(const QString &key, const QVariantList &aDefault) const;
+    QVariantList readEntry(const char *key, const QVariantList &aDefault) const;
+#endif
 
     /*!
      * \overload
@@ -272,127 +269,103 @@ public:
      * \warning This function doesn't convert the items returned
      *          to any type. It's actually a list of QVariant strings. If you
      *          want the items converted to a specific type use
-     *          readEntry(const char*, const QList<T>&) const
+     *          readEntry(QAnyStringView, const QList<T>&) const
      */
-    QVariantList readEntry(const QString &key, const QVariantList &aDefault) const;
-    /*!
-     * \overload readEntry(const QString&, const QVariantList&) const
-     * The \a key name will be encoded in UTF-8.
-     */
-    QVariantList readEntry(const char *key, const QVariantList &aDefault) const;
+    QVariantList readEntry(QAnyStringView key, const QVariantList &aDefault) const;
+
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
+    QStringList readEntry(const QString &key, const QStringList &aDefault) const;
+    QStringList readEntry(const char *key, const QStringList &aDefault) const;
+#endif
 
     /*!
      * Reads the string list values of an entry specified by \a key in the current group, returning \a aDefault value if the key is not found.
      * \sa readXdgListEntry(), writeEntry(), deleteEntry(), hasKey()
      */
-    QStringList readEntry(const QString &key, const QStringList &aDefault) const;
-    /*!
-     * \overload readEntry(const QString&, const QStringList&) const
-     * The \a key name will be encoded in UTF-8.
-     */
-    QStringList readEntry(const char *key, const QStringList &aDefault) const;
+    QStringList readEntry(QAnyStringView key, const QStringList &aDefault) const;
 
     /*!
      * Reads a list of values of an entry specified by \a key in the current group, returning \a aDefault value if the key is not found.
      * \sa readXdgListEntry(), writeEntry(), deleteEntry(), hasKey()
      */
     template<typename T>
-    QList<T> readEntry(const QString &key, const QList<T> &aDefault) const
-    {
-        return readEntry(key.toUtf8().constData(), aDefault);
-    }
-    /*!
-     * \overload readEntry<T>(const QString&, const QList<T>&) const
-     * The \a key name will be encoded in UTF-8.
-     */
-    template<typename T>
-    QList<T> readEntry(const char *key, const QList<T> &aDefault) const;
-
-    /*!
-     * \overload readEntry(const QString&, std::chrono::duration<Rep, Period>)
-     * The \a key name will be encoded in UTF-8.
-     * \since 6.22
-     */
-    template<typename Rep, typename Period>
-    std::chrono::duration<Rep, Period> readEntry(const char *key, std::chrono::duration<Rep, Period> defaultValue) const;
+    QList<T> readEntry(QAnyStringView key, const QList<T> &aDefault) const;
 
     /*!
      * Reads a std::chrono duration of an entry specified by \a key in the current group, returning the \a defaultValue if the key is not found.
      * \since 6.22
      */
     template<typename Rep, typename Period>
-    std::chrono::duration<Rep, Period> readEntry(const QString &key, std::chrono::duration<Rep, Period> defaultValue) const;
+    std::chrono::duration<Rep, Period> readEntry(QAnyStringView key, std::chrono::duration<Rep, Period> defaultValue) const;
 
-    /*!
-     * Reads the list of strings of an entry specified by \a pKey in the current group, returning \a aDefault value if the key is not found.
-     * \sa readEntry(const QString&, const QStringList&)
-     */
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
     QStringList readXdgListEntry(const QString &pKey, const QStringList &aDefault = QStringList()) const;
-    /*!
-     *\overload readXdgListEntry(const QString&, const QStringList&) const
-     * The \a key name will be encoded in UTF-8.
-     */
     QStringList readXdgListEntry(const char *key, const QStringList &aDefault = QStringList()) const;
+#endif
 
     /*!
-     * Reads the untranslated list of strings of an entry specified by \a pKey in the current group, returning \a aDefault value if the key is not found.
-     * \sa readEntryUntranslated(const QString&, const QStringList&)
-     * \since 6.33
+     * Reads the list of strings of an entry specified by \a key in the current group, returning \a aDefault value if the key is not found.
+     * \sa readEntry(QAnyStringView, const QStringList&)
      */
-    QStringList readXdgListEntryUntranslated(const QString &pKey, const QStringList &aDefault = QStringList()) const;
-    /*!
-     *\overload readXdgListEntryUntranslated(const QString&, const QStringList&) const
-     * The \a key name will be encoded in UTF-8.
-     * \since 6.33
-     */
-    QStringList readXdgListEntryUntranslated(const char *key, const QStringList &aDefault = QStringList()) const;
+    QStringList readXdgListEntry(QAnyStringView key, const QStringList &aDefault = QStringList()) const;
 
-    /*!
-     * Reads the path value of an entry specified by \a pKey in the current group, returning \a aDefault value if the key is not found. If \a aDefault is null, an empty QString() is returned.
-     *
-     * Dollar expansion is activated for this value, so that for example $HOME gets expanded.
-     */
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
     QString readPathEntry(const QString &pKey, const QString &aDefault) const;
-    /*!
-     * \overload readPathEntry(const QString&, const QString&) const
-     * The \a key name will be encoded in UTF-8.
-     */
     QString readPathEntry(const char *key, const QString &aDefault) const;
+#endif
+
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
+    QStringList readXdgListEntryUntranslated(const QString &pKey, const QStringList &aDefault = QStringList()) const;
+    QStringList readXdgListEntryUntranslated(const char *key, const QStringList &aDefault = QStringList()) const;
+#endif
+    /*!
+     * Reads the untranslated list of strings of an entry specified by \a key in the current group, returning \a aDefault value if the key is not found.
+     * \sa readEntryUntranslated(QAnyStringView, const QStringList&)
+     * \since 6.33
+     */
+    QStringList readXdgListEntryUntranslated(QAnyStringView key, const QStringList &aDefault = QStringList()) const;
 
     /*!
-     * Reads the list of paths of an entry specified by \a pKey in the current group, returning \a aDefault value if the key is not found.
+     * Reads the path value of an entry specified by \a key in the current group, returning \a aDefault value if the key is not found. If \a aDefault is null,
+     * an empty QString() is returned.
      *
      * Dollar expansion is activated for this value, so that for example $HOME gets expanded.
      */
+    QString readPathEntry(QAnyStringView key, const QString &aDefault) const;
+
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
     QStringList readPathEntry(const QString &pKey, const QStringList &aDefault) const;
-    /*!
-     * \overload readPathEntry(const QString&, const QStringList&) const
-     * The \a key name will be encoded in UTF-8.
-     */
     QStringList readPathEntry(const char *key, const QStringList &aDefault) const;
+#endif
 
     /*!
-     * Reads the untranslated string for an entry specified by \a pKey in the current group, returning \a aDefault value if the key is not found.
+     * Reads the list of paths of an entry specified by \a key in the current group, returning \a aDefault value if the key is not found.
+     *
+     * Dollar expansion is activated for this value, so that for example $HOME gets expanded.
      */
+    QStringList readPathEntry(QAnyStringView key, const QStringList &aDefault) const;
+
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
     QString readEntryUntranslated(const QString &pKey, const QString &aDefault = QString()) const;
-    /*!
-     * \overload readEntryUntranslated(const QString&, const QString&) const
-     * The \a key name will be encoded in UTF-8.
-     */
     QString readEntryUntranslated(const char *key, const QString &aDefault = QString()) const;
+#endif
+
+    /*!
+     * Reads the untranslated string for an entry specified by \a key in the current group, returning \a aDefault value if the key is not found.
+     */
+    QString readEntryUntranslated(QAnyStringView key, const QString &aDefault = QString()) const;
+
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
+    QVariant readEntryUntranslated(const QString &key, const QVariant &aDefault) const;
+    QVariant readEntryUntranslated(const char *key, const QVariant &aDefault) const;
+#endif
 
     /*!
      * Reads the untranslated value of an entry specified by \a key in the current group, returning \a aDefault value if the key is not found.
      * \sa writeEntry(), deleteEntry(), hasKey()
      * \since 6.33
      */
-    QVariant readEntryUntranslated(const QString &key, const QVariant &aDefault) const;
-    /*!
-     * \overload readEntryUntranslated(const QString &key, const QVariant &aDefault) const
-     * The \a key name will be encoded in UTF-8.
-     * \since 6.33
-     */
-    QVariant readEntryUntranslated(const char *key, const QVariant &aDefault) const;
+    QVariant readEntryUntranslated(QAnyStringView key, const QVariant &aDefault) const;
 
     /*!
      * Reads the untranslated value of an entry specified by \a key in the current group, returning \a aDefault value if the key is not found.
@@ -402,17 +375,12 @@ public:
      * \since 6.33
      */
     template<typename T>
-    T readEntryUntranslated(const QString &key, const T &aDefault) const
-    {
-        return readEntry(key.toUtf8().constData(), aDefault);
-    }
-    /*!
-     * \overload readEntryUntranslated<T>(const QString&, const T&) const
-     * The \a key name will be encoded in UTF-8.
-     * \since 6.33
-     */
-    template<typename T>
-    T readEntryUntranslated(const char *key, const T &aDefault) const;
+    T readEntryUntranslated(QAnyStringView key, const T &aDefault) const;
+
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
+    void writeEntry(const QString &key, const QVariant &value, WriteConfigFlags pFlags = Normal);
+    void writeEntry(const char *key, const QVariant &value, WriteConfigFlags pFlags = Normal);
+#endif
 
     /*!
      * Writes \a key and \a value to the configuration object with the given \a pFlags.
@@ -421,140 +389,109 @@ public:
      * KConfig::reparseConfiguration() or syncNow().
      * \sa readEntry(), writeXdgListEntry(), deleteEntry()
      */
-    void writeEntry(const QString &key, const QVariant &value, WriteConfigFlags pFlags = Normal);
-    /*!
-     * \overload writeEntry(const QString&, const QVariant&, WriteConfigFlags)
-     * The \a key will be encoded in UTF-8.
-     */
-    void writeEntry(const char *key, const QVariant &value, WriteConfigFlags pFlags = Normal);
+    void writeEntry(QAnyStringView key, const QVariant &value, WriteConfigFlags pFlags = Normal);
 
-    /*!
-     * \overload writeEntry(const QString&, const QVariant&, WriteConfigFlags)
-     * The \a key will be encoded in UTF-8.
-     */
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
     void writeEntry(const QString &key, const QString &value, WriteConfigFlags pFlags = Normal);
-    /*!
-     * \overload writeEntry(const QString&, const QVariant&, WriteConfigFlags)
-     * The \a key will be encoded in UTF-8.
-     */
     void writeEntry(const char *key, const QString &value, WriteConfigFlags pFlags = Normal);
+#endif
 
     /*!
-     * \overload writeEntry(const QString&, const QVariant&, WriteConfigFlags)
+     * \overload writeEntry(QAnyStringView, const QVariant&, WriteConfigFlags)
      */
+    void writeEntry(QAnyStringView key, const QString &value, WriteConfigFlags pFlags = Normal);
+
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
     void writeEntry(const QString &key, const QByteArray &value, WriteConfigFlags pFlags = Normal);
-    /*!
-     * \overload writeEntry(const QString&, const QVariant&, WriteConfigFlags)
-     * The \a key will be encoded in UTF-8.
-     */
     void writeEntry(const char *key, const QByteArray &value, WriteConfigFlags pFlags = Normal);
+#endif
 
     /*!
-     * \overload writeEntry(const QString&, const QVariant&, WriteConfigFlags)
+     * \overload writeEntry(QAnyStringView, const QVariant&, WriteConfigFlags)
      */
+    void writeEntry(QAnyStringView key, const QByteArray &value, WriteConfigFlags pFlags = Normal);
+
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
     void writeEntry(const QString &key, const char *value, WriteConfigFlags pFlags = Normal);
-    /*!
-     * \overload writeEntry(const QString&, const QVariant&, WriteConfigFlags)
-     * The \a key will be encoded in UTF-8.
-     */
     void writeEntry(const char *key, const char *value, WriteConfigFlags pFlags = Normal);
+#endif
 
     /*!
-     * \overload writeEntry(const QString&, const QVariant&, WriteConfigFlags)
-     * The \a key will be encoded in UTF-8.
+     * \overload writeEntry(QAnyStringView, const QVariant&, WriteConfigFlags)
      */
-    template<typename T>
-    void writeEntry(const char *key, const T &value, WriteConfigFlags pFlags = Normal);
-    /*!
-     * \overload writeEntry(const QString&, const QVariant&, WriteConfigFlags)
-     */
-    template<typename T>
-    void writeEntry(const QString &key, const T &value, WriteConfigFlags pFlags = Normal)
-    {
-        writeEntry(key.toUtf8().constData(), value, pFlags);
-    }
+    void writeEntry(QAnyStringView key, const char *value, WriteConfigFlags pFlags = Normal);
 
     /*!
      * \overload writeEntry(const QString&, const QVariant&, WriteConfigFlags)
      */
+    template<typename T>
+    void writeEntry(QAnyStringView key, const T &value, WriteConfigFlags pFlags = Normal);
+
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
     void writeEntry(const QString &key, const QStringList &value, WriteConfigFlags pFlags = Normal);
-    /*!
-     * \overload writeEntry(const QString&, const QVariant&, WriteConfigFlags)
-     * The \a key will be encoded in UTF-8.
-     */
     void writeEntry(const char *key, const QStringList &value, WriteConfigFlags pFlags = Normal);
+#endif
 
     /*!
-     * \overload writeEntry(const QString&, const QVariant&, WriteConfigFlags)
+     * \overload writeEntry(QAnyStringView, const QVariant&, WriteConfigFlags)
      */
+    void writeEntry(QAnyStringView key, const QStringList &value, WriteConfigFlags pFlags = Normal);
+
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
     void writeEntry(const QString &key, const QVariantList &value, WriteConfigFlags pFlags = Normal);
-    /*!
-     * \overload writeEntry(const QString&, const QVariant&, WriteConfigFlags)
-     * The \a key will be encoded in UTF-8.
-     */
     void writeEntry(const char *key, const QVariantList &value, WriteConfigFlags pFlags = Normal);
+#endif
+    void writeEntry(QAnyStringView key, const QVariantList &value, WriteConfigFlags pFlags = Normal);
 
     /*!
-     * \overload writeEntry(const QString&, const QVariant&, WriteConfigFlags)
+     * \overload writeEntry(QAnyStringView, const QVariant&, WriteConfigFlags)
      */
     template<typename T>
-    void writeEntry(const QString &key, const QList<T> &value, WriteConfigFlags pFlags = Normal)
-    {
-        writeEntry(key.toUtf8().constData(), value, pFlags);
-    }
-    /*!
-     * \overload writeEntry(const QString&, const QVariant&, WriteConfigFlags)
-     * The \a key will be encoded in UTF-8.
-     */
-    template<typename T>
-    void writeEntry(const char *key, const QList<T> &value, WriteConfigFlags pFlags = Normal);
+    void writeEntry(QAnyStringView key, const QList<T> &value, WriteConfigFlags pFlags = Normal);
 
     /*!
-     * \overload writeEntry(const QString&, const QVariant&, WriteConfigFlags)
+     * \overload writeEntry(QAnyStringView, const QVariant&, WriteConfigFlags)
      * \since 6.22
      */
     template<typename Rep, typename Period>
-    void writeEntry(const QString &key, std::chrono::duration<Rep, Period> value, WriteConfigFlags pFlags = Normal);
+    void writeEntry(QAnyStringView key, std::chrono::duration<Rep, Period> value, WriteConfigFlags pFlags = Normal);
+
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
+    void writeXdgListEntry(const QString &pKey, const QStringList &value, WriteConfigFlags pFlags = Normal);
+    void writeXdgListEntry(const char *key, const QStringList &value, WriteConfigFlags pFlags = Normal);
+#endif
 
     /*!
-     * \overload writeEntry(const QString&, const QVariant&, WriteConfigFlags)
-     * The \a key will be encoded in UTF-8.
-     * \since 6.22
-     */
-    template<typename Rep, typename Period>
-    void writeEntry(const char *key, std::chrono::duration<Rep, Period> value, WriteConfigFlags pFlags = Normal);
-
-    /*!
-     * Writes \a pKey and \a value to the configuration object with the given \a pFlags,
+     * Writes \a key and \a value to the configuration object with the given \a pFlags,
      * where the \a value matches a list of strings following the XDG desktop entry specification.
      * \sa writeEntry(), readXdgListEntry()
      */
-    void writeXdgListEntry(const QString &pKey, const QStringList &value, WriteConfigFlags pFlags = Normal);
-    /*!
-     * \overload writeXdgListEntry(const QString&, const QStringList&, WriteConfigFlags)
-     * The \a key will be encoded in UTF-8.
-     */
-    void writeXdgListEntry(const char *key, const QStringList &value, WriteConfigFlags pFlags = Normal);
+    void writeXdgListEntry(QAnyStringView key, const QStringList &value, WriteConfigFlags pFlags = Normal);
 
-    /*!
-     * Writes \a pKey and \a value to the configuration object with the given \a pFlags,
-     * where the \a value matches a file path.
-     *
-     * If the path includes the absolute name for $HOME, the user's home directory
-     * is replaced with "$HOME" in the persistent storage.
-     *
-     * The path should therefore be read back with readPathEntry().
-     * \sa writeEntry(), readPathEntry()
-     */
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
     void writePathEntry(const QString &pKey, const QString &path, WriteConfigFlags pFlags = Normal);
-    /*!
-     * \overload writePathEntry(const QString&, const QString&, WriteConfigFlags)
-     * The \a key will be encoded in UTF-8.
-     */
     void writePathEntry(const char *Key, const QString &path, WriteConfigFlags pFlags = Normal);
+#endif
 
     /*!
-     * Writes \a pKey and \a value to the configuration object with the given \a pFlags,
+     * Writes \a key and \a path to the configuration object with the given \a pFlags,
+     * where the \a path matches a file path.
+     *
+     * If the path includes the absolute name for $HOME, the user's home directory
+     * is replaced with "$HOME" in the persistent storage.
+     *
+     * The path should therefore be read back with readPathEntry().
+     * \sa writeEntry(), readPathEntry()
+     */
+    void writePathEntry(QAnyStringView key, const QString &path, WriteConfigFlags pFlags = Normal);
+
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
+    void writePathEntry(const QString &pKey, const QStringList &value, WriteConfigFlags pFlags = Normal);
+    void writePathEntry(const char *key, const QStringList &value, WriteConfigFlags pFlags = Normal);
+#endif
+
+    /*!
+     * Writes \a key and \a value to the configuration object with the given \a pFlags,
      * where the \a value matches a file path.
      *
      * If the path includes the absolute name for $HOME, the user's home directory
@@ -563,25 +500,25 @@ public:
      * The path should therefore be read back with readPathEntry().
      * \sa writeEntry(), readPathEntry()
      */
-    void writePathEntry(const QString &pKey, const QStringList &value, WriteConfigFlags pFlags = Normal);
-    /*!
-     * \overload writePathEntry(const QString&, const QStringList&, WriteConfigFlags)
-     * The \a key will be encoded in UTF-8.
-     */
-    void writePathEntry(const char *key, const QStringList &value, WriteConfigFlags pFlags = Normal);
+    void writePathEntry(QAnyStringView key, const QStringList &value, WriteConfigFlags pFlags = Normal);
+
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
+    void deleteEntry(const QString &pKey, WriteConfigFlags pFlags = Normal);
+    void deleteEntry(const char *key, WriteConfigFlags pFlags = Normal);
+#endif
 
     /*!
-     * Deletes the entry specified by \a pKey in the current group with the given \a pFlags.
+     * Deletes the entry specified by \a key in the current group with the given \a pFlags.
      *
      * This also hides system wide defaults.
      * \sa deleteGroup(), readEntry(), writeEntry()
      */
-    void deleteEntry(const QString &pKey, WriteConfigFlags pFlags = Normal);
-    /*!
-     * \overload deleteEntry(const QString&, WriteConfigFlags)
-     * The \a key will be encoded in UTF-8.
-     */
-    void deleteEntry(const char *key, WriteConfigFlags pFlags = Normal);
+    void deleteEntry(QAnyStringView key, WriteConfigFlags pFlags = Normal);
+
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
+    bool hasKey(const QString &key) const;
+    bool hasKey(const char *key) const;
+#endif
 
     /*!
      * Returns whether the \a key exists in this group in any of the configuration sources.
@@ -590,12 +527,7 @@ public:
      * will return the default value passed to them.
      * \sa readEntry()
      */
-    bool hasKey(const QString &key) const;
-    /*!
-     * \overload hasKey(const QString&) const
-     * The \a key will be encoded in UTF-8.
-     */
-    bool hasKey(const char *key) const;
+    bool hasKey(QAnyStringView key) const;
 
     /*!
      * Returns whether this group may be changed.
@@ -603,6 +535,11 @@ public:
      * \sa {https://develop.kde.org/docs/administration/kiosk/}{Kiosk - Simple configuration management for large deployment}
      */
     bool isImmutable() const override;
+
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
+    bool isEntryImmutable(const QString &key) const;
+    bool isEntryImmutable(const char *key) const;
+#endif
 
     /*!
      * Returns whether it is possible to change the given entry \a key.
@@ -612,12 +549,12 @@ public:
      * \sa KAuthorized
      * \sa {https://develop.kde.org/docs/administration/kiosk/}{Kiosk - Simple configuration management for large deployment}
      */
-    bool isEntryImmutable(const QString &key) const;
-    /*!
-     * \overload isEntryImmutable(const QString&) const
-     * The \a key will be encoded in UTF-8.
-     */
-    bool isEntryImmutable(const char *key) const;
+    bool isEntryImmutable(QAnyStringView key) const;
+
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
+    void revertToDefault(const QString &key, WriteConfigFlags pFlag = WriteConfigFlags());
+    void revertToDefault(const char *key, WriteConfigFlags pFlag = WriteConfigFlags());
+#endif
 
     /*!
      * Reverts an entry \a key to the default settings with the given \a pFlag in the current group.
@@ -632,13 +569,12 @@ public:
      * global setting will be copied to the configuration file that this
      * object manipulates.
      */
-    void revertToDefault(const QString &key, WriteConfigFlags pFlag = WriteConfigFlags());
+    void revertToDefault(QAnyStringView key, WriteConfigFlags pFlag = WriteConfigFlags());
 
-    /*!
-     * \overload revertToDefault(const QString&, WriteConfigFlags)
-     * The \a key will be encoded in UTF-8.
-     */
-    void revertToDefault(const char *key, WriteConfigFlags pFlag = WriteConfigFlags());
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
+    bool hasDefault(const QString &key) const;
+    bool hasDefault(const char *key) const;
+#endif
 
     /*!
      * Returns whether a default is specified for an entry \a key in either the
@@ -663,12 +599,7 @@ public:
      * the computed default, the application will keep using the computed default
      * and will follow changes the computed default makes over time.
      */
-    bool hasDefault(const QString &key) const;
-    /*!
-     * \overload hasDefault(const QString&) const
-     * The \a key will be encoded in UTF-8.
-     */
-    bool hasDefault(const char *key) const;
+    bool hasDefault(QAnyStringView key) const;
 
     /*!
      * Returns a map (tree) of entries for all entries in this group.
@@ -691,21 +622,25 @@ private:
 
     friend class KConfigGroupPrivate;
 
+#ifdef KCONFIGCORE_BUILD_REMOVED_API
+    static QVariant convertToQVariant(const char *pKey, const QByteArray &value, const QVariant &aDefault);
+#endif
+
     /*!
      * \internal
      *
      * Return the data in \a value converted to a QVariant
      *
-     * \a pKey the name of the entry being converted, this is only used for error
+     * \a key the name of the entry being converted, this is only used for error
      * reporting
      *
      * \a value the UTF-8 data to be converted
      *
-     * \a aDefault the default value if \a pKey is not found
+     * \a aDefault the default value if \a key is not found
      *
      * Returns \a value converted to QVariant, or \a aDefault if \a value is invalid or cannot be converted.
      */
-    static QVariant convertToQVariant(const char *pKey, const QByteArray &value, const QVariant &aDefault);
+    static QVariant convertToQVariant(QAnyStringView key, const QByteArray &value, const QVariant &aDefault);
 
     KCONFIGCORE_NO_EXPORT void moveValue(const char *key, KConfigGroup &other, WriteConfigFlags pFlags);
 
@@ -732,7 +667,7 @@ Q_DECLARE_TYPEINFO(KConfigGroup, Q_RELOCATABLE_TYPE);
  */
 #define KCONFIGGROUP_DECLARE_ENUM_QOBJECT(Class, Enum)                                                                                                         \
     template<>                                                                                                                                                 \
-    Class::Enum KConfigGroup::readEntry(const char *key, const Class::Enum &def) const                                                                         \
+    Class::Enum KConfigGroup::readEntry(QAnyStringView key, const Class::Enum &def) const                                                                      \
     {                                                                                                                                                          \
         const QMetaObject *M_obj = &Class::staticMetaObject;                                                                                                   \
         const int M_index = M_obj->indexOfEnumerator(#Enum);                                                                                                   \
@@ -743,7 +678,7 @@ Q_DECLARE_TYPEINFO(KConfigGroup, Q_RELOCATABLE_TYPE);
         return static_cast<Class::Enum>(M_enum.keyToValue(M_data.constData()));                                                                                \
     }                                                                                                                                                          \
     template<>                                                                                                                                                 \
-    void KConfigGroup::writeEntry(const char *key, const Class::Enum &value, KConfigBase::WriteConfigFlags flags)                                              \
+    void KConfigGroup::writeEntry(QAnyStringView key, const Class::Enum &value, KConfigBase::WriteConfigFlags flags)                                           \
     {                                                                                                                                                          \
         const QMetaObject *M_obj = &Class::staticMetaObject;                                                                                                   \
         const int M_index = M_obj->indexOfEnumerator(#Enum);                                                                                                   \
@@ -761,7 +696,7 @@ Q_DECLARE_TYPEINFO(KConfigGroup, Q_RELOCATABLE_TYPE);
  */
 #define KCONFIGGROUP_DECLARE_FLAGS_QOBJECT(Class, Flags)                                                                                                       \
     template<>                                                                                                                                                 \
-    Class::Flags KConfigGroup::readEntry(const char *key, const Class::Flags &def) const                                                                       \
+    Class::Flags KConfigGroup::readEntry(QAnyStringView key, const Class::Flags &def) const                                                                    \
     {                                                                                                                                                          \
         const QMetaObject *M_obj = &Class::staticMetaObject;                                                                                                   \
         const int M_index = M_obj->indexOfEnumerator(#Flags);                                                                                                  \
@@ -772,7 +707,7 @@ Q_DECLARE_TYPEINFO(KConfigGroup, Q_RELOCATABLE_TYPE);
         return static_cast<Class::Flags>(M_enum.keysToValue(M_data.constData()));                                                                              \
     }                                                                                                                                                          \
     template<>                                                                                                                                                 \
-    void KConfigGroup::writeEntry(const char *key, const Class::Flags &value, KConfigBase::WriteConfigFlags flags)                                             \
+    void KConfigGroup::writeEntry(QAnyStringView key, const Class::Flags &value, KConfigBase::WriteConfigFlags flags)                                          \
     {                                                                                                                                                          \
         const QMetaObject *M_obj = &Class::staticMetaObject;                                                                                                   \
         const int M_index = M_obj->indexOfEnumerator(#Flags);                                                                                                  \
@@ -785,21 +720,21 @@ Q_DECLARE_TYPEINFO(KConfigGroup, Q_RELOCATABLE_TYPE);
 #include "kconfigconversioncheck_p.h"
 
 template<typename T>
-T KConfigGroup::readEntry(const char *key, const T &defaultValue) const
+T KConfigGroup::readEntry(QAnyStringView key, const T &defaultValue) const
 {
     KConfigConversionCheck::to_QVariant<T>();
     return qvariant_cast<T>(readEntry(key, QVariant::fromValue(defaultValue)));
 }
 
 template<typename T>
-T KConfigGroup::readEntryUntranslated(const char *key, const T &defaultValue) const
+T KConfigGroup::readEntryUntranslated(QAnyStringView key, const T &defaultValue) const
 {
     KConfigConversionCheck::to_QVariant<T>();
     return qvariant_cast<T>(readEntryUntranslated(key, QVariant::fromValue(defaultValue)));
 }
 
 template<typename T>
-QList<T> KConfigGroup::readEntry(const char *key, const QList<T> &defaultValue) const
+QList<T> KConfigGroup::readEntry(QAnyStringView key, const QList<T> &defaultValue) const
 {
     KConfigConversionCheck::to_QVariant<T>();
     KConfigConversionCheck::to_QString<T>();
@@ -821,26 +756,20 @@ QList<T> KConfigGroup::readEntry(const char *key, const QList<T> &defaultValue) 
 }
 
 template<typename Rep, typename Period>
-std::chrono::duration<Rep, Period> KConfigGroup::readEntry(const char *key, std::chrono::duration<Rep, Period> value) const
-{
-    return std::chrono::duration<Rep, Period>(readEntry(key, value.count()));
-}
-
-template<typename Rep, typename Period>
-std::chrono::duration<Rep, Period> KConfigGroup::readEntry(const QString &key, std::chrono::duration<Rep, Period> value) const
+std::chrono::duration<Rep, Period> KConfigGroup::readEntry(QAnyStringView key, std::chrono::duration<Rep, Period> value) const
 {
     return std::chrono::duration<Rep, Period>(readEntry(key, value.count()));
 }
 
 template<typename T>
-void KConfigGroup::writeEntry(const char *key, const T &value, WriteConfigFlags pFlags)
+void KConfigGroup::writeEntry(QAnyStringView key, const T &value, WriteConfigFlags pFlags)
 {
     KConfigConversionCheck::to_QVariant<T>();
     writeEntry(key, QVariant::fromValue(value), pFlags);
 }
 
 template<typename T>
-void KConfigGroup::writeEntry(const char *key, const QList<T> &list, WriteConfigFlags pFlags)
+void KConfigGroup::writeEntry(QAnyStringView key, const QList<T> &list, WriteConfigFlags pFlags)
 {
     KConfigConversionCheck::to_QVariant<T>();
     KConfigConversionCheck::to_QString<T>();
@@ -853,13 +782,7 @@ void KConfigGroup::writeEntry(const char *key, const QList<T> &list, WriteConfig
 }
 
 template<typename Rep, typename Period>
-void KConfigGroup::writeEntry(const QString &key, std::chrono::duration<Rep, Period> value, WriteConfigFlags pFlags)
-{
-    writeEntry(key, value.count(), pFlags);
-}
-
-template<typename Rep, typename Period>
-void KConfigGroup::writeEntry(const char *key, std::chrono::duration<Rep, Period> value, WriteConfigFlags pFlags)
+void KConfigGroup::writeEntry(QAnyStringView key, std::chrono::duration<Rep, Period> value, WriteConfigFlags pFlags)
 {
     writeEntry(key, value.count(), pFlags);
 }
