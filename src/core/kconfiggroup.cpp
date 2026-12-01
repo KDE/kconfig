@@ -215,10 +215,9 @@ static QVarLengthArray<qreal, 8> asRealList(QByteArrayView string)
     return ret;
 }
 
-static QString errString(const char *pKey, const QByteArray &value, const QVariant &aDefault)
+static QString errString(QAnyStringView pKey, const QByteArray &value, const QVariant &aDefault)
 {
-    return QStringLiteral("\"%1\" - conversion of \"%3\" to %2 failed")
-        .arg(QString::fromLatin1(pKey), QString::fromLatin1(aDefault.typeName()), QString::fromLatin1(value));
+    return QStringLiteral("\"%1\" - conversion of \"%3\" to %2 failed").arg(pKey, QString::fromLatin1(aDefault.typeName()), QString::fromLatin1(value));
 }
 
 static QString formatError(int expected, int got)
@@ -226,7 +225,7 @@ static QString formatError(int expected, int got)
     return QStringLiteral(" (wrong format: expected %1 items, got %2)").arg(expected).arg(got);
 }
 
-QVariant KConfigGroup::convertToQVariant(const char *pKey, const QByteArray &value, const QVariant &aDefault)
+QVariant KConfigGroup::convertToQVariant(QAnyStringView pKey, const QByteArray &value, const QVariant &aDefault)
 {
     // if a type handler is added here you must add a QVConversions definition
     // to kconfigconversioncheck_p.h, or KConfigConversionCheck::to_QVariant will not allow
@@ -462,7 +461,7 @@ bool KConfigGroup::isValid() const
 }
 
 KConfigGroupGui _kde_internal_KConfigGroupGui;
-static inline bool readEntryGui(const QByteArray &data, const char *key, const QVariant &input, QVariant &output)
+static inline bool readEntryGui(const QByteArray &data, QAnyStringView key, const QVariant &input, QVariant &output)
 {
     if (_kde_internal_KConfigGroupGui.readEntryGui) {
         return _kde_internal_KConfigGroupGui.readEntryGui(data, key, input, output);
@@ -650,12 +649,7 @@ bool KConfigGroup::isEntryImmutable(const QString &key) const
     return isEntryImmutable(key.toUtf8().constData());
 }
 
-QString KConfigGroup::readEntryUntranslated(const QString &pKey, const QString &aDefault) const
-{
-    return readEntryUntranslated(pKey.toUtf8().constData(), aDefault);
-}
-
-QString KConfigGroup::readEntryUntranslated(const char *key, const QString &aDefault) const
+QString KConfigGroup::readEntryUntranslated(QAnyStringView key, const QString &aDefault) const
 {
     Q_ASSERT_X(isValid(), "KConfigGroup::readEntryUntranslated", "accessing an invalid group");
 
@@ -666,17 +660,12 @@ QString KConfigGroup::readEntryUntranslated(const char *key, const QString &aDef
     return result;
 }
 
-QString KConfigGroup::readEntry(const char *key, const char *aDefault) const
+QString KConfigGroup::readEntry(QAnyStringView key, const char *aDefault) const
 {
     return readEntry(key, QString::fromUtf8(aDefault));
 }
 
-QString KConfigGroup::readEntry(const QString &key, const char *aDefault) const
-{
-    return readEntry(key.toUtf8().constData(), aDefault);
-}
-
-QString KConfigGroup::readEntry(const char *key, const QString &aDefault) const
+QString KConfigGroup::readEntry(QAnyStringView key, const QString &aDefault) const
 {
     Q_ASSERT_X(isValid(), "KConfigGroup::readEntry", "accessing an invalid group");
 
@@ -695,12 +684,7 @@ QString KConfigGroup::readEntry(const char *key, const QString &aDefault) const
     return aValue;
 }
 
-QString KConfigGroup::readEntry(const QString &key, const QString &aDefault) const
-{
-    return readEntry(key.toUtf8().constData(), aDefault);
-}
-
-QStringList KConfigGroup::readEntry(const char *key, const QStringList &aDefault) const
+QStringList KConfigGroup::readEntry(QAnyStringView key, const QStringList &aDefault) const
 {
     Q_ASSERT_X(isValid(), "KConfigGroup::readEntry", "accessing an invalid group");
 
@@ -712,12 +696,7 @@ QStringList KConfigGroup::readEntry(const char *key, const QStringList &aDefault
     return KConfigGroupPrivate::deserializeList(data);
 }
 
-QStringList KConfigGroup::readEntry(const QString &key, const QStringList &aDefault) const
-{
-    return readEntry(key.toUtf8().constData(), aDefault);
-}
-
-QVariant KConfigGroup::readEntry(const char *key, const QVariant &aDefault) const
+QVariant KConfigGroup::readEntry(QAnyStringView key, const QVariant &aDefault) const
 {
     Q_ASSERT_X(isValid(), "KConfigGroup::readEntry", "accessing an invalid group");
 
@@ -734,12 +713,7 @@ QVariant KConfigGroup::readEntry(const char *key, const QVariant &aDefault) cons
     return value;
 }
 
-QVariant KConfigGroup::readEntry(const QString &key, const QVariant &aDefault) const
-{
-    return readEntry(key.toUtf8().constData(), aDefault);
-}
-
-QVariantList KConfigGroup::readEntry(const char *key, const QVariantList &aDefault) const
+QVariantList KConfigGroup::readEntry(QAnyStringView key, const QVariantList &aDefault) const
 {
     Q_ASSERT_X(isValid(), "KConfigGroup::readEntry", "accessing an invalid group");
 
@@ -759,17 +733,7 @@ QVariantList KConfigGroup::readEntry(const char *key, const QVariantList &aDefau
     return value;
 }
 
-QVariantList KConfigGroup::readEntry(const QString &key, const QVariantList &aDefault) const
-{
-    return readEntry(key.toUtf8().constData(), aDefault);
-}
-
-QStringList KConfigGroup::readXdgListEntry(const QString &key, const QStringList &aDefault) const
-{
-    return readXdgListEntry(key.toUtf8().constData(), aDefault);
-}
-
-QStringList KConfigGroup::readXdgListEntry(const char *key, const QStringList &aDefault) const
+QStringList KConfigGroup::readXdgListEntry(QAnyStringView key, const QStringList &aDefault) const
 {
     Q_ASSERT_X(isValid(), "KConfigGroup::readXdgListEntry", "accessing an invalid group");
 
@@ -804,12 +768,7 @@ QStringList KConfigGroup::readXdgListEntry(const char *key, const QStringList &a
     return value;
 }
 
-QString KConfigGroup::readPathEntry(const QString &pKey, const QString &aDefault) const
-{
-    return readPathEntry(pKey.toUtf8().constData(), aDefault);
-}
-
-QString KConfigGroup::readPathEntry(const char *key, const QString &aDefault) const
+QString KConfigGroup::readPathEntry(QAnyStringView key, const QString &aDefault) const
 {
     Q_ASSERT_X(isValid(), "KConfigGroup::readPathEntry", "accessing an invalid group");
 
@@ -823,12 +782,7 @@ QString KConfigGroup::readPathEntry(const char *key, const QString &aDefault) co
     return KConfigPrivate::expandString(aValue);
 }
 
-QStringList KConfigGroup::readPathEntry(const QString &pKey, const QStringList &aDefault) const
-{
-    return readPathEntry(pKey.toUtf8().constData(), aDefault);
-}
-
-QStringList KConfigGroup::readPathEntry(const char *key, const QStringList &aDefault) const
+QStringList KConfigGroup::readPathEntry(QAnyStringView key, const QStringList &aDefault) const
 {
     Q_ASSERT_X(isValid(), "KConfigGroup::readPathEntry", "accessing an invalid group");
 
