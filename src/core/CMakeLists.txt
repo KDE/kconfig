@@ -27,6 +27,7 @@ target_sources(KF6ConfigCore PRIVATE
     kauthorized.cpp
     kemailsettings.cpp
     kconfigwatcher.cpp
+    removed_api.cpp
 )
 
 if (WIN32)
