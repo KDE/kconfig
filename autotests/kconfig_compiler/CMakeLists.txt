@@ -213,3 +213,56 @@ target_link_libraries(test17qml PRIVATE Qt6::Gui Qt6::Qml Qt6::Test KF6::ConfigG
 if (NOT QT6_IS_SHARED_LIBS_BUILD)
     qt6_import_qml_plugins(test17qml)
 endif()
+
+########### precompiled headers ###############
+
+# Every test here parses the QtCore headers that the KConfig headers include, so they share one
+# precompiled header. ccache caches no compile that uses one unless its sloppiness allows it.
+set(_sloppiness "pch_defines,time_macros")
+set(_ccache "")
+if(CMAKE_CXX_COMPILER_LAUNCHER MATCHES "ccache")
+    list(GET CMAKE_CXX_COMPILER_LAUNCHER 0 _ccache)
+elseif(CMAKE_CXX_COMPILER MATCHES "ccache")
+    set(_ccache ${CMAKE_CXX_COMPILER})
+endif()
+if(_ccache)
+    execute_process(COMMAND ${_ccache} -k sloppiness OUTPUT_VARIABLE _sloppiness ERROR_QUIET)
+endif()
+
+if(NOT CMAKE_DISABLE_PRECOMPILE_HEADERS AND _sloppiness MATCHES "pch_defines" AND _sloppiness MATCHES "time_macros")
+    file(CONFIGURE OUTPUT ${CMAKE_CURRENT_BINARY_DIR}/kconfig_compiler_test_pch.cpp CONTENT "")
+    add_library(kconfig_compiler_test_pch OBJECT ${CMAKE_CURRENT_BINARY_DIR}/kconfig_compiler_test_pch.cpp)
+    set_target_properties(kconfig_compiler_test_pch PROPERTIES AUTOMOC OFF)
+    target_link_libraries(kconfig_compiler_test_pch PRIVATE Qt6::Core)
+    # GCC ignores a precompiled header when a macro that it reads differs, so match the tests.
+    target_compile_definitions(kconfig_compiler_test_pch PRIVATE QT_FORCE_ASSERTS)
+    target_precompile_headers(kconfig_compiler_test_pch PRIVATE
+        <QCoreApplication>
+        <QDate>
+        <QDebug>
+        <QExplicitlySharedDataPointer>
+        <QHash>
+        <QIODevice>
+        <QObject>
+        <QPoint>
+        <QRect>
+        <QSize>
+        <QStandardPaths>
+        <QString>
+        <QStringList>
+        <QUrl>
+        <QUuid>
+        <QVariant>
+    )
+
+    get_property(_targets DIRECTORY PROPERTY BUILDSYSTEM_TARGETS)
+    foreach(_target ${_targets})
+        get_target_property(_type ${_target} TYPE)
+        if(_type STREQUAL "EXECUTABLE")
+            target_precompile_headers(${_target} REUSE_FROM kconfig_compiler_test_pch)
+            # The generated sources include their moc files, so this file is empty.
+            set_source_files_properties(${CMAKE_CURRENT_BINARY_DIR}/${_target}_autogen/mocs_compilation.cpp
+                PROPERTIES SKIP_PRECOMPILE_HEADERS ON)
+        endif()
+    endforeach()
+endif()
