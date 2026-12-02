@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: kconfig5_qt\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-04-11 02:17+0000\n"
-"PO-Revision-Date: 2026-10-07 11:45+0200\n"
+"PO-Revision-Date: 2026-12-01 11:28+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavian\n"
@@ -466,7 +466,7 @@ msgstr "Подеси п&речице са тастатуре…"
 #, qt-format
 msgctxt "KStandardActions|"
 msgid "&Configure %1…"
-msgstr "&Подеси %1…"
+msgstr "&Подеси програм %1…"
 
 #: gui/kstandardactions_p.h:124
 msgctxt "KStandardActions|"
@@ -482,7 +482,7 @@ msgstr "Подеси &обавјештења…"
 #, qt-format
 msgctxt "KStandardActions|"
 msgid "%1 &Handbook"
-msgstr "&Приручник за %1"
+msgstr "&Приручник за програм %1"
 
 #: gui/kstandardactions_p.h:130
 msgctxt "KStandardActions|"
@@ -503,7 +503,7 @@ msgstr "Подеси &језик…"
 #, qt-format
 msgctxt "KStandardActions|"
 msgid "&About %1"
-msgstr "&О %1"
+msgstr "&О програму %1"
 
 #: gui/kstandardactions_p.h:134
 msgctxt "KStandardActions|"
@@ -1011,7 +1011,7 @@ msgid ""
 "Group to look in. Use \"<default>\" for the root group, or use repeatedly "
 "for nested groups."
 msgstr ""
-"Група у којој се тражи. Задајте „<default>“ за корјену групу, или понављајте "
+"Група у којој се тражи. Задајте „<default>“ за корјену групу или понављајте "
 "за угнијежђене групе."
 
 #: kreadconfig/kreadconfig.cpp:52 kreadconfig/kwriteconfig.cpp:31
