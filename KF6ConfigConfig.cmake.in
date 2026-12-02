@@ -13,6 +13,7 @@ if(@KCONFIG_USE_GUI@)
 endif()
 
 if(NOT @BUILD_SHARED_LIBS@)
+    find_dependency(Qt6Concurrent "@REQUIRED_QT_VERSION@")
     if(@KCONFIG_USE_DBUS@)
         find_dependency(Qt6DBus "@REQUIRED_QT_VERSION@")
     endif()
