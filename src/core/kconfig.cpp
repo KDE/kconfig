@@ -941,7 +941,8 @@ KConfigIniBackend::ParseInfo KConfigPrivate::parseGlobalSystemFiles()
     bool fileIsImmutable = false;
     const QByteArray utf8Locale = locale.toUtf8();
     for (const QString &file : globalSystemFiles) {
-        KConfigIniBackend::ParseOptions parseOpts = KConfigIniBackend::ParseGlobal | KConfigIniBackend::ParseExpansions | KConfigIniBackend::ParseDefaults;
+        KConfigIniBackend::ParseOptions parseOpts = KConfigIniBackend::ParseGlobal | KConfigIniBackend::ParseDefaults;
+        parseOpts.setFlag(KConfigIniBackend::ParseExpansions, parseExpansions);
         KConfigIniBackend backend(std::make_unique<KConfigIniBackendPathDevice>(file));
         if (backend.parseConfig(utf8Locale, entryMap, parseOpts) == KConfigIniBackend::ParseImmutable) {
             fileIsImmutable = true;
@@ -958,7 +959,8 @@ void KConfigPrivate::parseGlobalUserFiles()
 
     const QByteArray utf8Locale = locale.toUtf8();
     for (const QString &file : globalUserFiles) {
-        KConfigIniBackend::ParseOptions parseOpts = KConfigIniBackend::ParseGlobal | KConfigIniBackend::ParseExpansions;
+        KConfigIniBackend::ParseOptions parseOpts = KConfigIniBackend::ParseGlobal;
+        parseOpts.setFlag(KConfigIniBackend::ParseExpansions, parseExpansions);
 
         if (file.compare(*sGlobalFileName, sPathCaseSensitivity) != 0) {
             parseOpts |= KConfigIniBackend::ParseDefaults;
@@ -1010,7 +1012,8 @@ void KConfigPrivate::parseSystemConfigFiles()
     const QByteArray utf8Locale = locale.toUtf8();
     for (const QString &file : std::as_const(files)) {
         KConfigIniBackend backend(std::make_unique<KConfigIniBackendPathDevice>(file));
-        constexpr auto parseOpts = KConfigIniBackend::ParseDefaults | KConfigIniBackend::ParseExpansions;
+        KConfigIniBackend::ParseOptions parseOpts = KConfigIniBackend::ParseDefaults;
+        parseOpts.setFlag(KConfigIniBackend::ParseExpansions, parseExpansions);
         bFileImmutable = backend.parseConfig(utf8Locale, entryMap, parseOpts) == KConfigIniBackend::ParseImmutable;
         if (bFileImmutable) {
             break;
@@ -1058,7 +1061,9 @@ void KConfigPrivate::parseUserConfigFiles()
             break;
         }
         if (file.compare(backingDevicePath, sPathCaseSensitivity) == 0) {
-            switch (mBackend.parseConfig(utf8Locale, entryMap, KConfigIniBackend::ParseExpansions)) {
+            KConfigIniBackend::ParseOptions parseOpts;
+            parseOpts.setFlag(KConfigIniBackend::ParseExpansions, parseExpansions);
+            switch (mBackend.parseConfig(utf8Locale, entryMap, parseOpts)) {
             case KConfigIniBackend::ParseOk:
                 break;
             case KConfigIniBackend::ParseImmutable:
@@ -1070,7 +1075,9 @@ void KConfigPrivate::parseUserConfigFiles()
             }
         } else {
             KConfigIniBackend backend(std::make_unique<KConfigIniBackendPathDevice>(file));
-            constexpr auto parseOpts = KConfigIniBackend::ParseDefaults | KConfigIniBackend::ParseExpansions;
+            KConfigIniBackend::ParseOptions parseOpts;
+            parseOpts = KConfigIniBackend::ParseDefaults;
+            parseOpts.setFlag(KConfigIniBackend::ParseExpansions, parseExpansions);
             bFileImmutable = backend.parseConfig(utf8Locale, entryMap, parseOpts) == KConfigIniBackend::ParseImmutable;
         }
     }

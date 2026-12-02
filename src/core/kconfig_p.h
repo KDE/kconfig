@@ -28,6 +28,7 @@ class KConfigPrivate
 
 public:
     KConfig::OpenFlags openFlags;
+    bool parseExpansions = true;
     QStandardPaths::StandardLocation resourceType;
 
     void changeFileName(const QString &fileName);

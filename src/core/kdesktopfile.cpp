@@ -32,6 +32,7 @@ public:
     KDesktopFilePrivate(QStandardPaths::StandardLocation resourceType, const QString &fileName)
         : KConfigPrivate(KConfig::SimpleConfig, resourceType)
     {
+        parseExpansions = false;
         changeFileName(fileName);
 
         // make sure the [Desktop Entry] group is always the first one, as required by the spec
