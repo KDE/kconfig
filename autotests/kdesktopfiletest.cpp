@@ -89,12 +89,22 @@ void KDesktopFileTest::testReadLocalized()
     QTextStream ts(&file);
     ts << "[Desktop Entry]\n"
           "Type=Application\n"
+          "Type[de]=Service\n"
           "Name=My Application\n"
           "Name[de]=Meine Anwendung\n"
           "Name[de@freiburg]=Mein Anwendungsle\n"
           "Name[de_CH]=Mein Anwendungsli\n"
           "Icon=foo\n"
-          "\n";
+          "Path=/usr\n"
+          "Path[de]=/tmp\n"
+          "URL=file:/usr\n"
+          "URL[de]=file:/tmp\n"
+          "Actions=correct\n"
+          "Actions[de]=wrong\n"
+          "MimeType=text/plain\n"
+          "MimeType[de]=image/png;\n"
+          "NoDisplay=false\n"
+          "NoDisplay[de]=true\n";
     file.close();
     QVERIFY(QFile::exists(fileName));
     QVERIFY(KDesktopFile::isDesktopFile(fileName));
@@ -107,6 +117,12 @@ void KDesktopFileTest::testReadLocalized()
 
     QEXPECT_FAIL("de@freiburg", "QLocale doesn't support modifiers", Continue);
     QTEST(df.readName(), "translation");
+    QCOMPARE(df.readType(), QStringLiteral("Application"));
+    QCOMPARE(df.readPath(), QStringLiteral("/usr"));
+    QCOMPARE(df.readUrl(), QStringLiteral("file:/usr"));
+    QCOMPARE(df.readActions(), {QStringLiteral("correct")});
+    QCOMPARE(df.readMimeTypes(), {QStringLiteral("text/plain")});
+    QCOMPARE(df.noDisplay(), false);
 }
 
 void KDesktopFileTest::testSuccessfulTryExec()
