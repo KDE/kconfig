@@ -2,967 +2,967 @@
 # Copyright (C) 2003 Free Software Foundation, Inc.
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003.
 #
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
-"Project-Id-Version: kwriteconfig\n"
-"Report-Msgid-Bugs-To: http://bugs.kde.org\n"
-"POT-Creation-Date: 2014-04-11 02:17+0000\n"
-"PO-Revision-Date: 2003-12-07 22:02+0000\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"Project-Id-Version: kconfig6_qt\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-13 00:52+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.0.2\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Qt-Contexts: true\n"
 
 #: core/kconfig.cpp:1215
 msgctxt "KConfig|"
 msgid "Please contact your system administrator."
-msgstr ""
+msgstr "Iltimos, tizim maʼmuringizga murojaat qiling."
 
 #: core/kconfigini.cpp:471
 #, qt-format
 msgctxt "KConfigIniBackend|"
 msgid "Configuration file \"%1\" not writable.\n"
-msgstr ""
+msgstr "\"%1\" moslama fayliga yozib bölmaydi.\n"
 
 #: core/kemailsettings.cpp:128 core/kemailsettings.cpp:131
 #: core/kemailsettings.cpp:139
 msgctxt "KEMailSettings|"
 msgid "Default"
-msgstr ""
+msgstr "Standart"
 
 #: gui/kstandardactions.cpp:48
 msgctxt "go back|"
 msgid "&Back"
-msgstr ""
+msgstr "&Orqaga"
 
 #: gui/kstandardactions.cpp:55
 msgctxt "go forward|"
 msgid "&Forward"
-msgstr ""
+msgstr "&Oldinga"
 
 #: gui/kstandardactions.cpp:62
 msgctxt "home page|"
 msgid "&Home"
-msgstr ""
+msgstr "&Boş sahifa"
 
 #: gui/kstandardactions_p.h:64
 msgctxt "KStandardActions|"
 msgid "&New"
-msgstr ""
+msgstr "&Yangi"
 
 #: gui/kstandardactions_p.h:64
 msgctxt "KStandardActions|"
 msgid "Create new document"
-msgstr ""
+msgstr "Yangi hujjat yaratiş"
 
 #: gui/kstandardactions_p.h:65
 msgctxt "KStandardActions|"
 msgid "&Open…"
-msgstr ""
+msgstr "&Oçiş…"
 
 #: gui/kstandardactions_p.h:65
 msgctxt "KStandardActions|"
 msgid "Open an existing document"
-msgstr ""
+msgstr "Mavjud hujjatni oçiş"
 
 #: gui/kstandardactions_p.h:66
 msgctxt "KStandardActions|"
 msgid "Open &Recent"
-msgstr ""
+msgstr "&Yaqindagilarni oçiş"
 
 #: gui/kstandardactions_p.h:66
 msgctxt "KStandardActions|"
 msgid "Open a document which was recently opened"
-msgstr ""
+msgstr "Yaqinda oçilgan hujjatni oçiş"
 
 #: gui/kstandardactions_p.h:67
 msgctxt "KStandardActions|"
 msgid "&Save"
-msgstr ""
+msgstr "&Saqlaş"
 
 #: gui/kstandardactions_p.h:67
 msgctxt "KStandardActions|"
 msgid "Save document"
-msgstr ""
+msgstr "Hujjatni saqlaş"
 
 #: gui/kstandardactions_p.h:68
 msgctxt "KStandardActions|"
 msgid "Save &As…"
-msgstr ""
+msgstr "Boşqaça &saqlaş…"
 
 #: gui/kstandardactions_p.h:68
 msgctxt "KStandardActions|"
 msgid "Save document under a new name"
-msgstr ""
+msgstr "Hujjatni yangi nom ostida saqlaş"
 
 #: gui/kstandardactions_p.h:69
 msgctxt "KStandardActions|"
 msgid "Re&vert"
-msgstr ""
+msgstr "&Qaytariş"
 
 #: gui/kstandardactions_p.h:69
 msgctxt "KStandardActions|"
 msgid "Revert unsaved changes made to document"
-msgstr ""
+msgstr "Hujjatga kiritilgan saqlanmagan özgarişlarni bekor qiliş"
 
 #: gui/kstandardactions_p.h:70
 msgctxt "KStandardActions|"
 msgid "&Close"
-msgstr ""
+msgstr "&Yopiş"
 
 #: gui/kstandardactions_p.h:70
 msgctxt "KStandardActions|"
 msgid "Close document"
-msgstr ""
+msgstr "Hujjatni yopiş"
 
 #: gui/kstandardactions_p.h:71
 msgctxt "KStandardActions|"
 msgid "&Print…"
-msgstr ""
+msgstr "&Çop etiş…"
 
 #: gui/kstandardactions_p.h:71
 msgctxt "KStandardActions|"
 msgid "Print document"
-msgstr ""
+msgstr "Hujjatni çop etiş"
 
 #: gui/kstandardactions_p.h:72
 msgctxt "KStandardActions|"
 msgid "Print Previe&w"
-msgstr ""
+msgstr "Çop etişni &oldindan köriş"
 
 #: gui/kstandardactions_p.h:72
 msgctxt "KStandardActions|"
 msgid "Show a print preview of document"
-msgstr ""
+msgstr "Hujjatni çop etişdan oldin körişni körsatiş"
 
 #: gui/kstandardactions_p.h:73
 msgctxt "KStandardActions|"
 msgid "&Mail…"
-msgstr ""
+msgstr "&Poçta orqali yuboriş…"
 
 #: gui/kstandardactions_p.h:73
 msgctxt "KStandardActions|"
 msgid "Send document by mail"
-msgstr ""
+msgstr "Hujjatni elektron poçta orqali yuboriş"
 
 #: gui/kstandardactions_p.h:74
 msgctxt "KStandardActions|"
 msgid "&Quit"
-msgstr ""
+msgstr "&Çiqiş"
 
 #: gui/kstandardactions_p.h:74
 msgctxt "KStandardActions|"
 msgid "Quit application"
-msgstr ""
+msgstr "Ilovadan çiqiş"
 
 #: gui/kstandardactions_p.h:76
 msgctxt "KStandardActions|"
 msgid "&Undo"
-msgstr ""
+msgstr "&Bekor qiliş"
 
 #: gui/kstandardactions_p.h:76
 msgctxt "KStandardActions|"
 msgid "Undo last action"
-msgstr ""
+msgstr "Oxirgi amalni bekor qiliş"
 
 #: gui/kstandardactions_p.h:77
 msgctxt "KStandardActions|"
 msgid "Re&do"
-msgstr ""
+msgstr "&Qaytariş"
 
 #: gui/kstandardactions_p.h:77
 msgctxt "KStandardActions|"
 msgid "Redo last undone action"
-msgstr ""
+msgstr "Oxirgi bekor qilingan amalni qaytariş"
 
 #: gui/kstandardactions_p.h:78
 msgctxt "KStandardActions|"
 msgid "Cu&t"
-msgstr ""
+msgstr "&Kesib oliş"
 
 #: gui/kstandardactions_p.h:78
 msgctxt "KStandardActions|"
 msgid "Cut selection to clipboard"
-msgstr ""
+msgstr "Tanlovni almaşuv buferiga kesib oliş"
 
 #: gui/kstandardactions_p.h:79
 msgctxt "KStandardActions|"
 msgid "&Copy"
-msgstr ""
+msgstr "&Nusxalaş"
 
 #: gui/kstandardactions_p.h:79
 msgctxt "KStandardActions|"
 msgid "Copy selection to clipboard"
-msgstr ""
+msgstr "Tanlovni almaşuv buferiga nusxalaş"
 
 #: gui/kstandardactions_p.h:80
 msgctxt "KStandardActions|"
 msgid "&Paste"
-msgstr ""
+msgstr "&Qöyiş"
 
 #: gui/kstandardactions_p.h:80
 msgctxt "KStandardActions|"
 msgid "Paste clipboard content"
-msgstr ""
+msgstr "Almaşuv buferi tarkibini qöyiş"
 
 #: gui/kstandardactions_p.h:81
 msgctxt "KStandardActions|"
 msgid "C&lear"
-msgstr ""
+msgstr "&Tozalaş"
 
 #: gui/kstandardactions_p.h:82
 msgctxt "KStandardActions|"
 msgid "Select &All"
-msgstr ""
+msgstr "Barçasini &tanlaş"
 
 #: gui/kstandardactions_p.h:83
 msgctxt "KStandardActions|"
 msgid "Dese&lect"
-msgstr ""
+msgstr "Tanlovni &bekor qiliş"
 
 #: gui/kstandardactions_p.h:84
 msgctxt "KStandardActions|"
 msgid "&Find…"
-msgstr ""
+msgstr "&Topiş…"
 
 #: gui/kstandardactions_p.h:85
 msgctxt "KStandardActions|"
 msgid "Find &Next"
-msgstr ""
+msgstr "&Keyingisini topiş"
 
 #: gui/kstandardactions_p.h:86
 msgctxt "KStandardActions|"
 msgid "Find Pre&vious"
-msgstr ""
+msgstr "&Oldingisini topiş"
 
 #: gui/kstandardactions_p.h:87
 msgctxt "KStandardActions|"
 msgid "&Replace…"
-msgstr ""
+msgstr "&Almaştiriş…"
 
 #: gui/kstandardactions_p.h:89
 msgctxt "KStandardActions|"
 msgid "Zoom to &Actual Size"
-msgstr ""
+msgstr "&Haqiqiy ölçamga keltiriş"
 
 #: gui/kstandardactions_p.h:89
 msgctxt "KStandardActions|"
 msgid "View document at its actual size"
-msgstr ""
+msgstr "Hujjatni haqiqiy ölçamida köriş"
 
 #: gui/kstandardactions_p.h:90
 msgctxt "KStandardActions|"
 msgid "&Fit to Page"
-msgstr ""
+msgstr "&Sahifaga moslaş"
 
 #: gui/kstandardactions_p.h:90
 msgctxt "KStandardActions|"
 msgid "Zoom to fit page in window"
-msgstr ""
+msgstr "Sahifani oynaga siğdiriş uçun maştablaş"
 
 #: gui/kstandardactions_p.h:91
 msgctxt "KStandardActions|"
 msgid "Fit to Page &Width"
-msgstr ""
+msgstr "Sahifa &eniga moslaş"
 
 #: gui/kstandardactions_p.h:91
 msgctxt "KStandardActions|"
 msgid "Zoom to fit page width in window"
-msgstr ""
+msgstr "Sahifa enini oynaga siğdiriş uçun maştablaş"
 
 #: gui/kstandardactions_p.h:92
 msgctxt "KStandardActions|"
 msgid "Fit to Page &Height"
-msgstr ""
+msgstr "Sahifa &böyiga moslaş"
 
 #: gui/kstandardactions_p.h:92
 msgctxt "KStandardActions|"
 msgid "Zoom to fit page height in window"
-msgstr ""
+msgstr "Sahifa böyini oynaga siğdiriş uçun maştablaş"
 
 #: gui/kstandardactions_p.h:93
 msgctxt "KStandardActions|"
 msgid "Zoom &In"
-msgstr ""
+msgstr "&Kattalaştiriş"
 
 #: gui/kstandardactions_p.h:94
 msgctxt "KStandardActions|"
 msgid "Zoom &Out"
-msgstr ""
+msgstr "&Kiçraytiriş"
 
 #: gui/kstandardactions_p.h:95
 msgctxt "KStandardActions|"
 msgid "&Zoom…"
-msgstr ""
+msgstr "&Maştab…"
 
 #: gui/kstandardactions_p.h:95
 msgctxt "KStandardActions|"
 msgid "Select zoom level"
-msgstr ""
+msgstr "Maştab darajasini tanlaş"
 
 #: gui/kstandardactions_p.h:96
 msgctxt "KStandardActions|"
 msgid "&Refresh"
-msgstr ""
+msgstr "&Yangilaş"
 
 #: gui/kstandardactions_p.h:96
 msgctxt "KStandardActions|"
 msgid "Refresh document"
-msgstr ""
+msgstr "Hujjatni yangilaş"
 
 #: gui/kstandardactions_p.h:98
 msgctxt "KStandardActions|"
 msgid "&Up"
-msgstr ""
+msgstr "&Yuqoriga"
 
 #: gui/kstandardactions_p.h:98
 msgctxt "KStandardActions|"
 msgid "Go up"
-msgstr ""
+msgstr "Yuqoriga ötiş"
 
 #: gui/kstandardactions_p.h:103
 msgctxt "KStandardActions|"
 msgid "&Previous Page"
-msgstr ""
+msgstr "&Oldingi sahifa"
 
 #: gui/kstandardactions_p.h:103
 msgctxt "KStandardActions|"
 msgid "Go to previous page"
-msgstr ""
+msgstr "Oldingi sahifaga ötiş"
 
 #: gui/kstandardactions_p.h:104
 msgctxt "KStandardActions|"
 msgid "&Next Page"
-msgstr ""
+msgstr "&Keyingi sahifa"
 
 #: gui/kstandardactions_p.h:104
 msgctxt "KStandardActions|"
 msgid "Go to next page"
-msgstr ""
+msgstr "Keyingi sahifaga ötiş"
 
 #: gui/kstandardactions_p.h:105
 msgctxt "KStandardActions|"
 msgid "&Go To…"
-msgstr ""
+msgstr "&Ötiş…"
 
 #: gui/kstandardactions_p.h:106
 msgctxt "KStandardActions|"
 msgid "&Go to Page…"
-msgstr ""
+msgstr "&Sahifaga ötiş…"
 
 #: gui/kstandardactions_p.h:107
 msgctxt "KStandardActions|"
 msgid "&Go to Line…"
-msgstr ""
+msgstr "&Qatorga ötiş…"
 
 #: gui/kstandardactions_p.h:108
 msgctxt "KStandardActions|"
 msgid "&First Page"
-msgstr ""
+msgstr "&Birinçi sahifa"
 
 #: gui/kstandardactions_p.h:108
 msgctxt "KStandardActions|"
 msgid "Go to first page"
-msgstr ""
+msgstr "Birinçi sahifaga ötiş"
 
 #: gui/kstandardactions_p.h:109
 msgctxt "KStandardActions|"
 msgid "&Last Page"
-msgstr ""
+msgstr "&Oxirgi sahifa"
 
 #: gui/kstandardactions_p.h:109
 msgctxt "KStandardActions|"
 msgid "Go to last page"
-msgstr ""
+msgstr "Oxirgi sahifaga ötiş"
 
 #: gui/kstandardactions_p.h:110
 msgctxt "KStandardActions|"
 msgid "&Back"
-msgstr ""
+msgstr "&Orqaga"
 
 #: gui/kstandardactions_p.h:110
 msgctxt "KStandardActions|"
 msgid "Go back in document"
-msgstr ""
+msgstr "Hujjatda orqaga qaytiş"
 
 #: gui/kstandardactions_p.h:111
 msgctxt "KStandardActions|"
 msgid "&Forward"
-msgstr ""
+msgstr "&Oldinga"
 
 #: gui/kstandardactions_p.h:111
 msgctxt "KStandardActions|"
 msgid "Go forward in document"
-msgstr ""
+msgstr "Hujjatda oldinga ötiş"
 
 #: gui/kstandardactions_p.h:113
 msgctxt "KStandardActions|"
 msgid "&Add Bookmark"
-msgstr ""
+msgstr "Xatçöp &qöşiş"
 
 #: gui/kstandardactions_p.h:114
 msgctxt "KStandardActions|"
 msgid "&Edit Bookmarks…"
-msgstr ""
+msgstr "Xatçöplarni &tahrirlaş…"
 
 #: gui/kstandardactions_p.h:116
 msgctxt "KStandardActions|"
 msgid "&Spelling…"
-msgstr ""
+msgstr "&Imlo…"
 
 #: gui/kstandardactions_p.h:116
 msgctxt "KStandardActions|"
 msgid "Check spelling in document"
-msgstr ""
+msgstr "Hujjatda imloni tekşiriş"
 
 #: gui/kstandardactions_p.h:118
 msgctxt "KStandardActions|"
 msgid "Show &Menubar"
-msgstr ""
+msgstr "&Menyu panelini körsatiş"
 
 #: gui/kstandardactions_p.h:118
 msgctxt "KStandardActions|"
 msgid "Show or hide menubar"
-msgstr ""
+msgstr "Menyu panelini körsatiş yoki yaşiriş"
 
 #: gui/kstandardactions_p.h:119
 msgctxt "KStandardActions|"
 msgid "Show &Toolbar"
-msgstr ""
+msgstr "&Asboblar panelini körsatiş"
 
 #: gui/kstandardactions_p.h:119
 msgctxt "KStandardActions|"
 msgid "Show or hide toolbar"
-msgstr ""
+msgstr "Asboblar panelini körsatiş yoki yaşiriş"
 
 #: gui/kstandardactions_p.h:120
 msgctxt "KStandardActions|"
 msgid "Show St&atusbar"
-msgstr ""
+msgstr "&Holat panelini körsatiş"
 
 #: gui/kstandardactions_p.h:120
 msgctxt "KStandardActions|"
 msgid "Show or hide statusbar"
-msgstr ""
+msgstr "Holat panelini körsatiş yoki yaşiriş"
 
 #: gui/kstandardactions_p.h:121
 msgctxt "KStandardActions|"
 msgid "F&ull Screen Mode"
-msgstr ""
+msgstr "&Töliq ekran rejimi"
 
 #: gui/kstandardactions_p.h:122
 msgctxt "KStandardActions|"
 msgid "Configure Keyboard S&hortcuts…"
-msgstr ""
+msgstr "Klaviatura &tugmalar birikmalarini moslaş…"
 
 #: gui/kstandardactions_p.h:123
 #, qt-format
 msgctxt "KStandardActions|"
 msgid "&Configure %1…"
-msgstr ""
+msgstr "%1 ni &moslaş…"
 
 #: gui/kstandardactions_p.h:124
 msgctxt "KStandardActions|"
 msgid "Configure Tool&bars…"
-msgstr ""
+msgstr "Asboblar &panellarini moslaş…"
 
 #: gui/kstandardactions_p.h:125
 msgctxt "KStandardActions|"
 msgid "Configure &Notifications…"
-msgstr ""
+msgstr "&Bildirişnomalarni moslaş…"
 
 #: gui/kstandardactions_p.h:129
 #, qt-format
 msgctxt "KStandardActions|"
 msgid "%1 &Handbook"
-msgstr ""
+msgstr "%1 &qöllanmasi"
 
 #: gui/kstandardactions_p.h:130
 msgctxt "KStandardActions|"
 msgid "What's &This?"
-msgstr ""
+msgstr "Bu &nima?"
 
 #: gui/kstandardactions_p.h:131
 msgctxt "KStandardActions|"
 msgid "&Report Bug…"
-msgstr ""
+msgstr "&Xato haqida xabar beriş…"
 
 #: gui/kstandardactions_p.h:132
 msgctxt "KStandardActions|"
 msgid "Configure &Language…"
-msgstr ""
+msgstr "&Tilni moslaş…"
 
 #: gui/kstandardactions_p.h:133
 #, qt-format
 msgctxt "KStandardActions|"
 msgid "&About %1"
-msgstr ""
+msgstr "%1 &haqida"
 
 #: gui/kstandardactions_p.h:134
 msgctxt "KStandardActions|"
 msgid "About &KDE"
-msgstr ""
+msgstr "&KDE haqida"
 
 #: gui/kstandardactions_p.h:135
 msgctxt "KStandardActions|"
 msgid "&Delete"
-msgstr ""
+msgstr "&Öçiriş"
 
 #: gui/kstandardactions_p.h:136
 msgctxt "KStandardActions|"
 msgid "&Rename…"
-msgstr ""
+msgstr "&Qayta nomlaş…"
 
 #: gui/kstandardactions_p.h:137
 msgctxt "KStandardActions|"
 msgid "&Move to Trash"
-msgstr ""
+msgstr "Çiqindilar qutisiga &taşlaş"
 
 #: gui/kstandardactions_p.h:138
 msgctxt "KStandardActions|"
 msgid "&Donate"
-msgstr ""
+msgstr "&Xayriya qiliş"
 
 #: gui/kstandardactions_p.h:139
 msgctxt "KStandardActions|"
 msgid "Open &Menu"
-msgstr ""
+msgstr "&Menyuni oçiş"
 
 #: gui/kstandardshortcut.cpp:74
 msgctxt "KStandardShortcut|@action"
 msgid "Open"
-msgstr ""
+msgstr "Oçiş"
 
 #: gui/kstandardshortcut.cpp:79
 msgctxt "KStandardShortcut|@action"
 msgid "New"
-msgstr ""
+msgstr "Yangi"
 
 #: gui/kstandardshortcut.cpp:82
 msgctxt "KStandardShortcut|@action"
 msgid "Close"
-msgstr ""
+msgstr "Yopiş"
 
 #: gui/kstandardshortcut.cpp:88
 msgctxt "KStandardShortcut|@action"
 msgid "Save"
-msgstr ""
+msgstr "Saqlaş"
 
 #: gui/kstandardshortcut.cpp:89
 msgctxt "KStandardShortcut|@action"
 msgid "Print"
-msgstr ""
+msgstr "Bosib çiqariş"
 
 #: gui/kstandardshortcut.cpp:92
 msgctxt "KStandardShortcut|@action"
 msgid "Quit"
-msgstr ""
+msgstr "Çiqiş"
 
 #: gui/kstandardshortcut.cpp:99
 msgctxt "KStandardShortcut|@action"
 msgid "Undo"
-msgstr ""
+msgstr "Bekor qiliş"
 
 #: gui/kstandardshortcut.cpp:100
 msgctxt "KStandardShortcut|@action"
 msgid "Redo"
-msgstr ""
+msgstr "Qaytariş"
 
 #: gui/kstandardshortcut.cpp:105
 msgctxt "KStandardShortcut|@action"
 msgid "Cut"
-msgstr ""
+msgstr "Kesiş"
 
 #: gui/kstandardshortcut.cpp:112
 msgctxt "KStandardShortcut|@action"
 msgid "Copy"
-msgstr ""
+msgstr "Nusxalaş"
 
 #: gui/kstandardshortcut.cpp:119
 msgctxt "KStandardShortcut|@action"
 msgid "Paste"
-msgstr ""
+msgstr "Qöyiş"
 
 #: gui/kstandardshortcut.cpp:126
 msgctxt "KStandardShortcut|@action"
 msgid "Paste Selection"
-msgstr ""
+msgstr "Tanlanganni qöyiş"
 
 #: gui/kstandardshortcut.cpp:134
 msgctxt "KStandardShortcut|@action"
 msgid "Select All"
-msgstr ""
+msgstr "Yangi jild"
 
 #: gui/kstandardshortcut.cpp:141
 msgctxt "KStandardShortcut|@action"
 msgid "Deselect"
-msgstr ""
+msgstr "Tanlovni bekor qiliş"
 
 #: gui/kstandardshortcut.cpp:148
 msgctxt "KStandardShortcut|@action"
 msgid "Delete Word Backwards"
-msgstr ""
+msgstr "Oldingi sözni öçiriş"
 
 #: gui/kstandardshortcut.cpp:160
 msgctxt "KStandardShortcut|@action"
 msgid "Delete Word Forward"
-msgstr ""
+msgstr "Keyingi sözni öçiriş"
 
 #: gui/kstandardshortcut.cpp:171
 msgctxt "KStandardShortcut|@action"
 msgid "Find"
-msgstr ""
+msgstr "Qidiriş"
 
 #: gui/kstandardshortcut.cpp:174
 msgctxt "KStandardShortcut|@action"
 msgid "Find Next"
-msgstr ""
+msgstr "Keyingisini topiş"
 
 #: gui/kstandardshortcut.cpp:186
 msgctxt "KStandardShortcut|@action"
 msgid "Find Prev"
-msgstr ""
+msgstr "Oldingisini topiş"
 
 #: gui/kstandardshortcut.cpp:193
 msgctxt "KStandardShortcut|@action"
 msgid "Replace"
-msgstr ""
+msgstr "Almaştiriş"
 
 #: gui/kstandardshortcut.cpp:202
 msgctxt "KStandardShortcut|@action Go to main page"
 msgid "Home"
-msgstr ""
+msgstr "Home"
 
 #: gui/kstandardshortcut.cpp:209
 msgctxt "KStandardShortcut|@action Beginning of document"
 msgid "Begin"
-msgstr ""
+msgstr "Boşlanişi"
 
 #: gui/kstandardshortcut.cpp:221
 msgctxt "KStandardShortcut|@action End of document"
 msgid "End"
-msgstr ""
+msgstr "End"
 
 #: gui/kstandardshortcut.cpp:233
 msgctxt "KStandardShortcut|@action"
 msgid "Prior"
-msgstr ""
+msgstr "Oldingi"
 
 #: gui/kstandardshortcut.cpp:240
 msgctxt "KStandardShortcut|@action Opposite to Prior"
 msgid "Next"
-msgstr ""
+msgstr "Keyingi"
 
 #: gui/kstandardshortcut.cpp:246
 msgctxt "KStandardShortcut|@action"
 msgid "Up"
-msgstr ""
+msgstr "Yuqoriga"
 
 #: gui/kstandardshortcut.cpp:249
 msgctxt "KStandardShortcut|@action"
 msgid "Back"
-msgstr ""
+msgstr "Orqaga"
 
 #: gui/kstandardshortcut.cpp:260
 msgctxt "KStandardShortcut|@action"
 msgid "Forward"
-msgstr ""
+msgstr "Oldinga"
 
 #: gui/kstandardshortcut.cpp:271
 msgctxt "KStandardShortcut|@action"
 msgid "Reload"
-msgstr ""
+msgstr "Qayta yuklaş"
 
 #: gui/kstandardshortcut.cpp:279
 msgctxt "KStandardShortcut|@action"
 msgid "Beginning of Line"
-msgstr ""
+msgstr "Qator boşiga"
 
 #: gui/kstandardshortcut.cpp:291
 msgctxt "KStandardShortcut|@action"
 msgid "End of Line"
-msgstr ""
+msgstr "Satr oxiri"
 
 #: gui/kstandardshortcut.cpp:303
 msgctxt "KStandardShortcut|@action"
 msgid "Go to Line"
-msgstr ""
+msgstr "Satrga ötiş"
 
 #: gui/kstandardshortcut.cpp:314
 msgctxt "KStandardShortcut|@action"
 msgid "Backward Word"
-msgstr ""
+msgstr "Bir söz orqaga"
 
 #: gui/kstandardshortcut.cpp:326
 msgctxt "KStandardShortcut|@action"
 msgid "Forward Word"
-msgstr ""
+msgstr "Bir söz oldinga"
 
 #: gui/kstandardshortcut.cpp:339
 msgctxt "KStandardShortcut|@action"
 msgid "Add Bookmark"
-msgstr ""
+msgstr "Xatçöp qöşiş"
 
 #: gui/kstandardshortcut.cpp:346
 msgctxt "KStandardShortcut|@action"
 msgid "Zoom In"
-msgstr ""
+msgstr "Kattalaştiriş"
 
 #: gui/kstandardshortcut.cpp:353
 msgctxt "KStandardShortcut|@action"
 msgid "Zoom Out"
-msgstr ""
+msgstr "Kiçraytiriş"
 
 #: gui/kstandardshortcut.cpp:360
 msgctxt "KStandardShortcut|@action"
 msgid "Full Screen Mode"
-msgstr ""
+msgstr "Töliq ekran rejimi"
 
 #: gui/kstandardshortcut.cpp:373
 msgctxt "KStandardShortcut|@action"
 msgid "Show Menu Bar"
-msgstr ""
+msgstr "Menyu panelini körsatiş"
 
 #: gui/kstandardshortcut.cpp:380
 msgctxt "KStandardShortcut|@action"
 msgid "Activate Next Tab"
-msgstr ""
+msgstr "Keyingi varaqni faollaştiriş"
 
 #: gui/kstandardshortcut.cpp:387
 msgctxt "KStandardShortcut|@action"
 msgid "Activate Previous Tab"
-msgstr ""
+msgstr "Oldingi varaqni faollaştiriş"
 
 #: gui/kstandardshortcut.cpp:394
 msgctxt "KStandardShortcut|@action"
 msgid "Help"
-msgstr ""
+msgstr "Yordam"
 
 #: gui/kstandardshortcut.cpp:397
 msgctxt "KStandardShortcut|@action"
 msgid "What's This"
-msgstr ""
+msgstr "Bu nima"
 
 #: gui/kstandardshortcut.cpp:406
 msgctxt "KStandardShortcut|@action"
 msgid "Text Completion"
-msgstr ""
+msgstr "Matnni töldiriş"
 
 #: gui/kstandardshortcut.cpp:413
 msgctxt "KStandardShortcut|@action"
 msgid "Previous Completion Match"
-msgstr ""
+msgstr "Oldingi töldiriş mosligi"
 
 #: gui/kstandardshortcut.cpp:424
 msgctxt "KStandardShortcut|@action"
 msgid "Next Completion Match"
-msgstr ""
+msgstr "Keyingi töldiriş mosligi"
 
 #: gui/kstandardshortcut.cpp:435
 msgctxt "KStandardShortcut|@action"
 msgid "Substring Completion"
-msgstr ""
+msgstr "Qismiy satrni töldiriş"
 
 #: gui/kstandardshortcut.cpp:443
 msgctxt "KStandardShortcut|@action"
 msgid "Previous Item in List"
-msgstr ""
+msgstr "Röyxatdagi oldingi element"
 
 #: gui/kstandardshortcut.cpp:450
 msgctxt "KStandardShortcut|@action"
 msgid "Next Item in List"
-msgstr ""
+msgstr "Röyxatdagi keyingi element"
 
 #: gui/kstandardshortcut.cpp:458
 msgctxt "KStandardShortcut|@action"
 msgid "Open Recent"
-msgstr ""
+msgstr "Yaqindagilarni oçiş"
 
 #: gui/kstandardshortcut.cpp:465
 msgctxt "KStandardShortcut|@action"
 msgid "Save As"
-msgstr ""
+msgstr "Boşqaça saqlaş"
 
 #: gui/kstandardshortcut.cpp:470
 msgctxt "KStandardShortcut|@action"
 msgid "Revert"
-msgstr ""
+msgstr "Qaytariş"
 
 #: gui/kstandardshortcut.cpp:473
 msgctxt "KStandardShortcut|@action"
 msgid "Print Preview"
-msgstr ""
+msgstr "Çop etişdan oldin köriş"
 
 #: gui/kstandardshortcut.cpp:478
 msgctxt "KStandardShortcut|@action"
 msgid "Mail"
-msgstr ""
+msgstr "Elektron poçta"
 
 #: gui/kstandardshortcut.cpp:479
 msgctxt "KStandardShortcut|@action"
 msgid "Clear"
-msgstr ""
+msgstr "Tozalaş"
 
 #: gui/kstandardshortcut.cpp:482
 msgctxt "KStandardShortcut|@action"
 msgid "Zoom to Actual Size"
-msgstr ""
+msgstr "Haqiqiy ölçamga keltiriş"
 
 #: gui/kstandardshortcut.cpp:489
 msgctxt "KStandardShortcut|@action"
 msgid "Fit To Page"
-msgstr ""
+msgstr "Sahifaga moslaş"
 
 #: gui/kstandardshortcut.cpp:496
 msgctxt "KStandardShortcut|@action"
 msgid "Fit To Width"
-msgstr ""
+msgstr "Eniga moslaş"
 
 #: gui/kstandardshortcut.cpp:503
 msgctxt "KStandardShortcut|@action"
 msgid "Fit To Height"
-msgstr ""
+msgstr "Böyiga moslaş"
 
 #: gui/kstandardshortcut.cpp:508
 msgctxt "KStandardShortcut|@action"
 msgid "Zoom"
-msgstr ""
+msgstr "Massştab"
 
 #: gui/kstandardshortcut.cpp:509
 msgctxt "KStandardShortcut|@action"
 msgid "Goto"
-msgstr ""
+msgstr "Ötiş"
 
 #: gui/kstandardshortcut.cpp:512
 msgctxt "KStandardShortcut|@action"
 msgid "Goto Page"
-msgstr ""
+msgstr "Sahifaga ötiş"
 
 #: gui/kstandardshortcut.cpp:519
 msgctxt "KStandardShortcut|@action"
 msgid "Document Back"
-msgstr ""
+msgstr "Hujjatda orqaga"
 
 #: gui/kstandardshortcut.cpp:526
 msgctxt "KStandardShortcut|@action"
 msgid "Document Forward"
-msgstr ""
+msgstr "Hujjatda oldinga"
 
 #: gui/kstandardshortcut.cpp:533
 msgctxt "KStandardShortcut|@action"
 msgid "Edit Bookmarks"
-msgstr ""
+msgstr "Xatçöplarni tahrirlaş"
 
 #: gui/kstandardshortcut.cpp:538
 msgctxt "KStandardShortcut|@action"
 msgid "Spelling"
-msgstr ""
+msgstr "Imlo"
 
 #: gui/kstandardshortcut.cpp:541
 msgctxt "KStandardShortcut|@action"
 msgid "Show Toolbar"
-msgstr ""
+msgstr "Asboblar panelini körsatiş"
 
 #: gui/kstandardshortcut.cpp:548
 msgctxt "KStandardShortcut|@action"
 msgid "Show Statusbar"
-msgstr ""
+msgstr "Holat panelini körsatiş"
 
 #: gui/kstandardshortcut.cpp:555
 msgctxt "KStandardShortcut|@action"
 msgid "Key Bindings"
-msgstr ""
+msgstr "Tugmalar birikmasi"
 
 #: gui/kstandardshortcut.cpp:562
 msgctxt "KStandardShortcut|@action"
 msgid "Configure Application"
-msgstr ""
+msgstr "Ilovani moslaş"
 
 #: gui/kstandardshortcut.cpp:569
 msgctxt "KStandardShortcut|@action"
 msgid "Configure Toolbars"
-msgstr ""
+msgstr "Asboblar panellarini moslaş"
 
 #: gui/kstandardshortcut.cpp:576
 msgctxt "KStandardShortcut|@action"
 msgid "Configure Notifications"
-msgstr ""
+msgstr "Bildirişnomalarni sozlaş"
 
 #: gui/kstandardshortcut.cpp:583
 msgctxt "KStandardShortcut|@action"
 msgid "Report Bug"
-msgstr ""
+msgstr "Xato haqida xabar beriş"
 
 #: gui/kstandardshortcut.cpp:590
 msgctxt "KStandardShortcut|@action"
 msgid "Configure Language…"
-msgstr ""
+msgstr "Tilni moslaş…"
 
 #: gui/kstandardshortcut.cpp:597
 msgctxt "KStandardShortcut|@action"
 msgid "About Application"
-msgstr ""
+msgstr "Ilova haqida"
 
 #: gui/kstandardshortcut.cpp:604
 msgctxt "KStandardShortcut|@action"
 msgid "About KDE"
-msgstr ""
+msgstr "KDE haqida"
 
 #: gui/kstandardshortcut.cpp:613
 msgctxt "KStandardShortcut|@action"
 msgid "Delete"
-msgstr ""
+msgstr "Öçiriş"
 
 #: gui/kstandardshortcut.cpp:620
 msgctxt "KStandardShortcut|@action"
 msgid "Rename"
-msgstr ""
+msgstr "Qayta nomlaş"
 
 #: gui/kstandardshortcut.cpp:627
 msgctxt "KStandardShortcut|@action"
 msgid "Move to Trash"
-msgstr ""
+msgstr "Çiqindi qutisiga taşlaş"
 
 #: gui/kstandardshortcut.cpp:632
 msgctxt "KStandardShortcut|@action"
 msgid "Donate"
-msgstr ""
+msgstr "Xayriya qiliş"
 
 #: gui/kstandardshortcut.cpp:635
 msgctxt "KStandardShortcut|@action"
 msgid "Show/Hide Hidden Files"
-msgstr ""
+msgstr "Yaşirin fayllarni körsatiş/yaşiriş"
 
 #: gui/kstandardshortcut.cpp:642
 msgctxt "KStandardShortcut|@action"
 msgid "Create Folder"
-msgstr ""
+msgstr "Jild yaratiş"
 
 #: gui/kstandardshortcut.cpp:649
 msgctxt ""
 "KStandardShortcut|@action referring to the menu bar or a hamburger menu"
 msgid "Open Main Menu"
-msgstr ""
+msgstr "Asosiy menyuni oçiş"
 
 #: gui/kstandardshortcut.cpp:656
 msgctxt "KStandardShortcut|@action"
 msgid "Open Context Menu"
-msgstr ""
+msgstr "Kontekst menyusini oçiş"
 
 #: kconf_update/kconf_update.cpp:368
 msgctxt "main|"
 msgid "KDE Tool for updating user configuration files"
-msgstr ""
+msgstr "Foydalanuvçi moslama fayllarini yangilaş uçun KDE vositasi"
 
 #: kconf_update/kconf_update.cpp:370
 msgctxt "main|"
 msgid "Keep output results from scripts"
-msgstr ""
+msgstr "Skriptlardan çiqgan natijalarni saqlaş"
 
 #: kconf_update/kconf_update.cpp:373
 msgctxt "main|"
@@ -970,36 +970,38 @@ msgid ""
 "For unit tests only: do not write the done entries, so that with every re-"
 "run, the scripts are executed again"
 msgstr ""
+"Faqat birlik testlari uçun: bajarilgan yozuvlarni yozmaslik, şunda har bir "
+"qayta işga tuşirişda skriptlar yana bajariladi"
 
 #: kconf_update/kconf_update.cpp:375
 msgctxt "main|"
 msgid "Check whether config file itself requires updating"
-msgstr ""
+msgstr "Moslama faylining özi yangilanişni talab qiliş-qilmasligini tekşiriş"
 
 #: kconf_update/kconf_update.cpp:378
 msgctxt "main|"
 msgid "File(s) to read update instructions from"
-msgstr ""
+msgstr "Yangilaniş yöriqnomalari öqiladigan fayl(lar)"
 
 #: kconfig_compiler/kconfig_compiler.cpp:739
 msgctxt "main|"
 msgid "Directory to generate files in [.]"
-msgstr ""
+msgstr "Fayllar yaratiladigan katalog [.]"
 
 #: kconfig_compiler/kconfig_compiler.cpp:740
 msgctxt "main|"
 msgid "directory"
-msgstr ""
+msgstr "katalog"
 
 #: kconfig_compiler/kconfig_compiler.cpp:744
 msgctxt "main|"
 msgid "Display software license."
-msgstr ""
+msgstr "Dasturiy taʼminot litsenziyasini körsatiş."
 
 #: kreadconfig/kreadconfig.cpp:46 kreadconfig/kwriteconfig.cpp:25
 msgctxt "main|"
 msgid "Use <file> instead of global config"
-msgstr ""
+msgstr "Global moslama örniga <file> dan foydalaniş"
 
 #: kreadconfig/kreadconfig.cpp:49 kreadconfig/kwriteconfig.cpp:28
 msgctxt "main|"
@@ -1007,31 +1009,33 @@ msgid ""
 "Group to look in. Use \"<default>\" for the root group, or use repeatedly "
 "for nested groups."
 msgstr ""
+"Qidiriladigan guruh. Ildiz guruh uçun \"<default>\" dan foydalaning yoki "
+"içma-iç guruhlar uçun takroran işlating."
 
 #: kreadconfig/kreadconfig.cpp:52 kreadconfig/kwriteconfig.cpp:31
 msgctxt "main|"
 msgid "Key to look for"
-msgstr ""
+msgstr "Qidiriladigan kalit"
 
 #: kreadconfig/kreadconfig.cpp:53
 msgctxt "main|"
 msgid "Default value"
-msgstr ""
+msgstr "Standart qiymat"
 
 #: kreadconfig/kreadconfig.cpp:54
 msgctxt "main|"
 msgid "Type of variable"
-msgstr ""
+msgstr "Özgaruvçi turi"
 
 #: kreadconfig/kreadconfig.cpp:55
 msgctxt "main|"
 msgid "Dump all entries"
-msgstr ""
+msgstr "Barça yozuvlarni çiqariş"
 
 #: kreadconfig/kreadconfig.cpp:56
 msgctxt "main|"
 msgid "Dump default values of all entries"
-msgstr ""
+msgstr "Barça yozuvlarning standart qiymatlarini çiqariş"
 
 #: kreadconfig/kreadconfig.cpp:59
 msgctxt "main|"
@@ -1039,11 +1043,15 @@ msgid ""
 "Include globals; by default, the global config files are not read if a file "
 "is specified"
 msgstr ""
+"Globallarni qöşiş; standart böyiça, agar fayl körsatilgan bölsa, global "
+"moslama fayllari öqilmaydi"
 
 #: kreadconfig/kreadconfig.cpp:92 kreadconfig/kwriteconfig.cpp:71
 msgctxt "main|"
 msgid "Group name cannot be empty, use \"<default>\" for the root group"
 msgstr ""
+"Guruh nomi böş bölişi mumkin emas, ildiz guruh uçun \"<default>\" dan "
+"foydalaning"
 
 #: kreadconfig/kwriteconfig.cpp:34
 msgctxt "main|"
@@ -1051,29 +1059,21 @@ msgid ""
 "Type of variable. Use \"bool\" for a boolean, otherwise it is treated as a "
 "string"
 msgstr ""
+"Özgaruvçi turi. Mantiqiy qiymat uçun \"bool\" dan foydalaning, aks holda u "
+"satr sifatida qaraladi"
 
 #: kreadconfig/kwriteconfig.cpp:36
 msgctxt "main|"
 msgid "Delete the designated key if enabled"
-msgstr ""
+msgstr "Agar yoqilgan bölsa, belgilangan kalitni öçiriş"
 
 #: kreadconfig/kwriteconfig.cpp:37
 msgctxt "notify|"
 msgid "Notify applications of the change"
-msgstr ""
+msgstr "Ilovalarni özgariş haqida xabardor qiliş"
 
 #: kreadconfig/kwriteconfig.cpp:38
 msgctxt "main|"
 msgid "The value to write. Mandatory, on a shell use '' for empty"
 msgstr ""
-
-#~ msgid "KWriteConfig"
-#~ msgstr "KWriteConfig"
-
-#~ msgctxt "NAME OF TRANSLATORS"
-#~ msgid "Your names"
-#~ msgstr "Mashrab Quvatov"
-
-#~ msgctxt "EMAIL OF TRANSLATORS"
-#~ msgid "Your emails"
-#~ msgstr "kmashrab@uni-bremen.de"
+"Yoziladigan qiymat. Majburiy, qobiqda böş qiymat uçun '' dan foydalaning"
