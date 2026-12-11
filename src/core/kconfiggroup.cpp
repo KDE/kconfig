@@ -786,7 +786,7 @@ QVariantList KConfigGroup::readEntry(const QString &key, const QVariantList &aDe
     return readEntry(key.toUtf8().constData(), aDefault);
 }
 
-static QStringList parseXdgList(QStringView data)
+static QStringList parseXdgList(const QString &data)
 {
     QStringList value;
     QString val;
