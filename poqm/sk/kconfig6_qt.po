@@ -20,7 +20,7 @@ msgstr ""
 "X-Generator: Lokalize 26.04.1\n"
 "X-Qt-Contexts: true\n"
 
-#: core/kconfig.cpp:1215
+#: core/kconfig.cpp:1208
 msgctxt "KConfig|"
 msgid "Please contact your system administrator."
 msgstr "Prosím, kontaktujte svojho správcu systému."

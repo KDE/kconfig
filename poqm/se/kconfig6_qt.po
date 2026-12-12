@@ -20,7 +20,7 @@ msgstr ""
 "X-Text-Markup: qtrich\n"
 "X-Qt-Contexts: true\n"
 
-#: core/kconfig.cpp:1215
+#: core/kconfig.cpp:1208
 msgctxt "KConfig|"
 msgid "Please contact your system administrator."
 msgstr ""
