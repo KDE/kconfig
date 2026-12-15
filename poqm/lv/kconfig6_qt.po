@@ -5,13 +5,14 @@
 # Aleksejs Zosims <locale@aleksejs.id.lv>, 2007.
 # Maris Nartiss <maris.kde@gmail.com>, 2007, 2008.
 # SPDX-FileCopyrightText: 2024, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kwriteconfig\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-04-11 02:17+0000\n"
-"PO-Revision-Date: 2026-11-25 21:57+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:30+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -67,7 +68,7 @@ msgstr "Izveidot jaunu dokumentu"
 #: gui/kstandardactions_p.h:65
 msgctxt "KStandardActions|"
 msgid "&Open…"
-msgstr "A&tvērt…"
+msgstr "&Atvērt…"
 
 #: gui/kstandardactions_p.h:65
 msgctxt "KStandardActions|"
@@ -77,7 +78,7 @@ msgstr "Atvērt pastāvošu dokumentu"
 #: gui/kstandardactions_p.h:66
 msgctxt "KStandardActions|"
 msgid "Open &Recent"
-msgstr "Atvērt &pastāvošu"
+msgstr "Atvērt &neseno"
 
 #: gui/kstandardactions_p.h:66
 msgctxt "KStandardActions|"
@@ -107,17 +108,17 @@ msgstr "Saglabāt dokumentu ar citu nosaukumu"
 #: gui/kstandardactions_p.h:69
 msgctxt "KStandardActions|"
 msgid "Re&vert"
-msgstr "At&saukt"
+msgstr "At&griezt"
 
 #: gui/kstandardactions_p.h:69
 msgctxt "KStandardActions|"
 msgid "Revert unsaved changes made to document"
-msgstr "Atsaukt nesaglabātās dokumenta izmaiņas"
+msgstr "Atmest nesaglabātās izmaiņas dokumentā"
 
 #: gui/kstandardactions_p.h:70
 msgctxt "KStandardActions|"
 msgid "&Close"
-msgstr "&Aizvērt"
+msgstr "Ai&zvērt"
 
 #: gui/kstandardactions_p.h:70
 msgctxt "KStandardActions|"
@@ -127,7 +128,7 @@ msgstr "Aizvērt dokumentu"
 #: gui/kstandardactions_p.h:71
 msgctxt "KStandardActions|"
 msgid "&Print…"
-msgstr "&Drukāt..."
+msgstr "&Drukāt…"
 
 #: gui/kstandardactions_p.h:71
 msgctxt "KStandardActions|"
@@ -137,7 +138,7 @@ msgstr "Drukāt dokumentu"
 #: gui/kstandardactions_p.h:72
 msgctxt "KStandardActions|"
 msgid "Print Previe&w"
-msgstr "Drukas priekš&skatījums"
+msgstr "Drukas &priekšskatījums"
 
 #: gui/kstandardactions_p.h:72
 msgctxt "KStandardActions|"
@@ -147,7 +148,7 @@ msgstr "Rādīt, kā izskatīsies izdrukāts dokuments"
 #: gui/kstandardactions_p.h:73
 msgctxt "KStandardActions|"
 msgid "&Mail…"
-msgstr "&Pasts…"
+msgstr "N&osūtīt pa pastu…"
 
 #: gui/kstandardactions_p.h:73
 msgctxt "KStandardActions|"
@@ -177,17 +178,17 @@ msgstr "Atsaukt pēdējo darbību"
 #: gui/kstandardactions_p.h:77
 msgctxt "KStandardActions|"
 msgid "Re&do"
-msgstr "A&tatsaukt"
+msgstr "Atkā&rtot"
 
 #: gui/kstandardactions_p.h:77
 msgctxt "KStandardActions|"
 msgid "Redo last undone action"
-msgstr "Atatsaukt pēdējo atsaukto darbību"
+msgstr "Atkārtot pēdējo atsaukto darbību"
 
 #: gui/kstandardactions_p.h:78
 msgctxt "KStandardActions|"
 msgid "Cu&t"
-msgstr "I&zgreizt"
+msgstr "Izgriez&t"
 
 #: gui/kstandardactions_p.h:78
 msgctxt "KStandardActions|"
@@ -202,7 +203,7 @@ msgstr "&Kopēt"
 #: gui/kstandardactions_p.h:79
 msgctxt "KStandardActions|"
 msgid "Copy selection to clipboard"
-msgstr "Kopēt atlasi uz starpliktuvi"
+msgstr "Kopēt atlasi starpliktuvē"
 
 #: gui/kstandardactions_p.h:80
 msgctxt "KStandardActions|"
@@ -227,7 +228,7 @@ msgstr "Atlasīt &visu"
 #: gui/kstandardactions_p.h:83
 msgctxt "KStandardActions|"
 msgid "Dese&lect"
-msgstr "&Noņemt atlasi"
+msgstr "Noņemt at&lasi"
 
 #: gui/kstandardactions_p.h:84
 msgctxt "KStandardActions|"
@@ -237,22 +238,22 @@ msgstr "&Meklēt…"
 #: gui/kstandardactions_p.h:85
 msgctxt "KStandardActions|"
 msgid "Find &Next"
-msgstr "Atrast &nākamo"
+msgstr "Meklēt &nākamo"
 
 #: gui/kstandardactions_p.h:86
 msgctxt "KStandardActions|"
 msgid "Find Pre&vious"
-msgstr "Atrast &iepriekšējo"
+msgstr "Meklēt ie&priekšējo"
 
 #: gui/kstandardactions_p.h:87
 msgctxt "KStandardActions|"
 msgid "&Replace…"
-msgstr "&Aizvietot…"
+msgstr "Aiz&stāt…"
 
 #: gui/kstandardactions_p.h:89
 msgctxt "KStandardActions|"
 msgid "Zoom to &Actual Size"
-msgstr "Tuvināt līdz &faktiskajam izmēram"
+msgstr "&Faktiskais izmērs"
 
 #: gui/kstandardactions_p.h:89
 msgctxt "KStandardActions|"
@@ -282,7 +283,7 @@ msgstr "Tuvināt, lai logā ietilpinātu lapas platumu"
 #: gui/kstandardactions_p.h:92
 msgctxt "KStandardActions|"
 msgid "Fit to Page &Height"
-msgstr "Ietilpināt lapas &augstumu"
+msgstr "Ietilpināt lapu &augstumā"
 
 #: gui/kstandardactions_p.h:92
 msgctxt "KStandardActions|"
@@ -302,7 +303,7 @@ msgstr "Tā&lināt"
 #: gui/kstandardactions_p.h:95
 msgctxt "KStandardActions|"
 msgid "&Zoom…"
-msgstr "&Tālummaiņa…"
+msgstr "Tālu&mmaiņa…"
 
 #: gui/kstandardactions_p.h:95
 msgctxt "KStandardActions|"
@@ -312,7 +313,7 @@ msgstr "Atlasīt tālummaiņas līmeni"
 #: gui/kstandardactions_p.h:96
 msgctxt "KStandardActions|"
 msgid "&Refresh"
-msgstr "&Pārlādēt"
+msgstr "Pā&rlādēt"
 
 #: gui/kstandardactions_p.h:96
 msgctxt "KStandardActions|"
@@ -322,7 +323,7 @@ msgstr "Pārlādēt dokumentu"
 #: gui/kstandardactions_p.h:98
 msgctxt "KStandardActions|"
 msgid "&Up"
-msgstr "&Augšup"
+msgstr "Au&gšup"
 
 #: gui/kstandardactions_p.h:98
 msgctxt "KStandardActions|"
@@ -332,7 +333,7 @@ msgstr "Iet augšup"
 #: gui/kstandardactions_p.h:103
 msgctxt "KStandardActions|"
 msgid "&Previous Page"
-msgstr "&Iepriekšējā lapa"
+msgstr "I&epriekšējā lapa"
 
 #: gui/kstandardactions_p.h:103
 msgctxt "KStandardActions|"
@@ -357,12 +358,12 @@ msgstr "&Iet uz…"
 #: gui/kstandardactions_p.h:106
 msgctxt "KStandardActions|"
 msgid "&Go to Page…"
-msgstr "&Iet uz lapu…"
+msgstr "Iet uz &lapu…"
 
 #: gui/kstandardactions_p.h:107
 msgctxt "KStandardActions|"
 msgid "&Go to Line…"
-msgstr "&Iet uz rindu…"
+msgstr "Iet uz &rindu…"
 
 #: gui/kstandardactions_p.h:108
 msgctxt "KStandardActions|"
@@ -377,7 +378,7 @@ msgstr "Iet uz pirmo lapu"
 #: gui/kstandardactions_p.h:109
 msgctxt "KStandardActions|"
 msgid "&Last Page"
-msgstr "&Pēdējā lapa"
+msgstr "Pē&dējā lapa"
 
 #: gui/kstandardactions_p.h:109
 msgctxt "KStandardActions|"
@@ -412,7 +413,7 @@ msgstr "&Pievienot grāmatzīmi"
 #: gui/kstandardactions_p.h:114
 msgctxt "KStandardActions|"
 msgid "&Edit Bookmarks…"
-msgstr "&Rediģēt grāmatzīmes..."
+msgstr "&Rediģēt grāmatzīmes…"
 
 #: gui/kstandardactions_p.h:116
 msgctxt "KStandardActions|"
@@ -447,7 +448,7 @@ msgstr "Rādīt vai slēpt rīkjoslu"
 #: gui/kstandardactions_p.h:120
 msgctxt "KStandardActions|"
 msgid "Show St&atusbar"
-msgstr "Rādīt s&tatusa joslu"
+msgstr "Rādīt &statusa joslu"
 
 #: gui/kstandardactions_p.h:120
 msgctxt "KStandardActions|"
@@ -457,7 +458,7 @@ msgstr "Rādīt vai slēpt statusa joslu"
 #: gui/kstandardactions_p.h:121
 msgctxt "KStandardActions|"
 msgid "F&ull Screen Mode"
-msgstr "Pilnekrāna &režīms"
+msgstr "Pi&lnekrāna režīms"
 
 #: gui/kstandardactions_p.h:122
 msgctxt "KStandardActions|"
@@ -473,7 +474,7 @@ msgstr "&Konfigurēt „%1“…"
 #: gui/kstandardactions_p.h:124
 msgctxt "KStandardActions|"
 msgid "Configure Tool&bars…"
-msgstr "Konfigurēt rīk&joslas..."
+msgstr "Konfigurēt rīk&joslas…"
 
 #: gui/kstandardactions_p.h:125
 msgctxt "KStandardActions|"
@@ -484,7 +485,7 @@ msgstr "Konfigurēt &paziņojumus…"
 #, qt-format
 msgctxt "KStandardActions|"
 msgid "%1 &Handbook"
-msgstr "%1 &rokasgrāmata"
+msgstr "„%1“ &rokasgrāmata"
 
 #: gui/kstandardactions_p.h:130
 msgctxt "KStandardActions|"
@@ -494,7 +495,7 @@ msgstr "Kas &tas ir?"
 #: gui/kstandardactions_p.h:131
 msgctxt "KStandardActions|"
 msgid "&Report Bug…"
-msgstr "&Ziņot par kļūdu..."
+msgstr "&Ziņot par kļūdu…"
 
 #: gui/kstandardactions_p.h:132
 msgctxt "KStandardActions|"
@@ -515,12 +516,12 @@ msgstr "Par &KDE"
 #: gui/kstandardactions_p.h:135
 msgctxt "KStandardActions|"
 msgid "&Delete"
-msgstr "&Dzēst"
+msgstr "Dzēs&t"
 
 #: gui/kstandardactions_p.h:136
 msgctxt "KStandardActions|"
 msgid "&Rename…"
-msgstr "&Pārdēvēt…"
+msgstr "Pā&rdēvēt…"
 
 #: gui/kstandardactions_p.h:137
 msgctxt "KStandardActions|"
@@ -575,7 +576,7 @@ msgstr "Atsaukt"
 #: gui/kstandardshortcut.cpp:100
 msgctxt "KStandardShortcut|@action"
 msgid "Redo"
-msgstr "Atatsaukt"
+msgstr "Atkārtot"
 
 #: gui/kstandardshortcut.cpp:105
 msgctxt "KStandardShortcut|@action"
@@ -620,22 +621,22 @@ msgstr "Dzēst vārdu uz priekšu"
 #: gui/kstandardshortcut.cpp:171
 msgctxt "KStandardShortcut|@action"
 msgid "Find"
-msgstr "Atrast"
+msgstr "Meklēt"
 
 #: gui/kstandardshortcut.cpp:174
 msgctxt "KStandardShortcut|@action"
 msgid "Find Next"
-msgstr "Atrast nākamo"
+msgstr "Meklēt nākamo"
 
 #: gui/kstandardshortcut.cpp:186
 msgctxt "KStandardShortcut|@action"
 msgid "Find Prev"
-msgstr "Atrast iepriekšējo"
+msgstr "Meklēt iepriekšējo"
 
 #: gui/kstandardshortcut.cpp:193
 msgctxt "KStandardShortcut|@action"
 msgid "Replace"
-msgstr "Aizvietot"
+msgstr "Aizstāt"
 
 #: gui/kstandardshortcut.cpp:202
 msgctxt "KStandardShortcut|@action Go to main page"
@@ -645,12 +646,12 @@ msgstr "Mājas"
 #: gui/kstandardshortcut.cpp:209
 msgctxt "KStandardShortcut|@action Beginning of document"
 msgid "Begin"
-msgstr "Sākt"
+msgstr "Sākums"
 
 #: gui/kstandardshortcut.cpp:221
 msgctxt "KStandardShortcut|@action End of document"
 msgid "End"
-msgstr "Beigt"
+msgstr "Beigas"
 
 #: gui/kstandardshortcut.cpp:233
 msgctxt "KStandardShortcut|@action"
@@ -700,12 +701,12 @@ msgstr "Iet uz rindu"
 #: gui/kstandardshortcut.cpp:314
 msgctxt "KStandardShortcut|@action"
 msgid "Backward Word"
-msgstr "Atpakaļ vārds"
+msgstr "Vārdu atpakaļ"
 
 #: gui/kstandardshortcut.cpp:326
 msgctxt "KStandardShortcut|@action"
 msgid "Forward Word"
-msgstr "Uz priekšu vārds"
+msgstr "Vārdu uz priekšu"
 
 #: gui/kstandardshortcut.cpp:339
 msgctxt "KStandardShortcut|@action"
@@ -735,7 +736,7 @@ msgstr "Rādīt izvēļņu joslu"
 #: gui/kstandardshortcut.cpp:380
 msgctxt "KStandardShortcut|@action"
 msgid "Activate Next Tab"
-msgstr "Aktivizēt jaunu cilni"
+msgstr "Aktivizēt nākamo cilni"
 
 #: gui/kstandardshortcut.cpp:387
 msgctxt "KStandardShortcut|@action"
@@ -760,12 +761,12 @@ msgstr "Teksta pabeigšana"
 #: gui/kstandardshortcut.cpp:413
 msgctxt "KStandardShortcut|@action"
 msgid "Previous Completion Match"
-msgstr "Iepriekšējā pabeigšanas atbilsme"
+msgstr "Iepriekšējā pabeigšanas atbilstība"
 
 #: gui/kstandardshortcut.cpp:424
 msgctxt "KStandardShortcut|@action"
 msgid "Next Completion Match"
-msgstr "Nākamā pabeigšanas atbilsme"
+msgstr "Nākamā pabeigšanas atbilstība"
 
 #: gui/kstandardshortcut.cpp:435
 msgctxt "KStandardShortcut|@action"
@@ -795,17 +796,17 @@ msgstr "Saglabāt kā"
 #: gui/kstandardshortcut.cpp:470
 msgctxt "KStandardShortcut|@action"
 msgid "Revert"
-msgstr "Atsaukt"
+msgstr "Atgriezt"
 
 #: gui/kstandardshortcut.cpp:473
 msgctxt "KStandardShortcut|@action"
 msgid "Print Preview"
-msgstr "Drukas priekšiestatījums"
+msgstr "Drukas priekšskatījums"
 
 #: gui/kstandardshortcut.cpp:478
 msgctxt "KStandardShortcut|@action"
 msgid "Mail"
-msgstr "Pasts"
+msgstr "Nosūtīt pa pastu"
 
 #: gui/kstandardshortcut.cpp:479
 msgctxt "KStandardShortcut|@action"
@@ -815,7 +816,7 @@ msgstr "Notīrīt"
 #: gui/kstandardshortcut.cpp:482
 msgctxt "KStandardShortcut|@action"
 msgid "Zoom to Actual Size"
-msgstr "Tuvināt līdz faktiskajam izmēram"
+msgstr "Faktiskais izmērs"
 
 #: gui/kstandardshortcut.cpp:489
 msgctxt "KStandardShortcut|@action"
@@ -880,7 +881,7 @@ msgstr "Rādīt statusa joslu"
 #: gui/kstandardshortcut.cpp:555
 msgctxt "KStandardShortcut|@action"
 msgid "Key Bindings"
-msgstr "Tastatūras saīsinājumi"
+msgstr "Tastatūras saīsnes"
 
 #: gui/kstandardshortcut.cpp:562
 msgctxt "KStandardShortcut|@action"
@@ -961,7 +962,7 @@ msgstr "Atvērt konteksta izvēlni"
 #: kconf_update/kconf_update.cpp:368
 msgctxt "main|"
 msgid "KDE Tool for updating user configuration files"
-msgstr "KDE rīkos lietotāja konfigurācijas datņu atjaunināšanai"
+msgstr "KDE rīks lietotāja konfigurācijas datņu atjaunināšanai"
 
 #: kconf_update/kconf_update.cpp:370
 msgctxt "main|"
@@ -975,7 +976,7 @@ msgid ""
 "run, the scripts are executed again"
 msgstr ""
 "Tikai vienību testiem: nerakstīt pabeigtos ierakstus, lai ar katru atkārtotu "
-"palaišanu, skripti tiktu izpildīti no jauna"
+"palaišanu skripti tiktu izpildīti no jauna"
 
 #: kconf_update/kconf_update.cpp:375
 msgctxt "main|"
@@ -1034,12 +1035,12 @@ msgstr "Mainīgā tips"
 #: kreadconfig/kreadconfig.cpp:55
 msgctxt "main|"
 msgid "Dump all entries"
-msgstr "Izmest visus ierakstus"
+msgstr "Izvadīt visus ierakstus"
 
 #: kreadconfig/kreadconfig.cpp:56
 msgctxt "main|"
 msgid "Dump default values of all entries"
-msgstr "Izmest visu ierakstu noklusējuma vērtības"
+msgstr "Izvadīt visu ierakstu noklusējuma vērtības"
 
 #: kreadconfig/kreadconfig.cpp:59
 msgctxt "main|"
@@ -1048,7 +1049,7 @@ msgid ""
 "is specified"
 msgstr ""
 "Iekļaut globālās vērtības. Pēc noklusējuma globālās konfigurācijas datnes "
-"netiek lasītas, ja ir precizēta datne."
+"netiek lasītas, ja ir norādīta datne."
 
 #: kreadconfig/kreadconfig.cpp:92 kreadconfig/kwriteconfig.cpp:71
 msgctxt "main|"
@@ -1062,13 +1063,13 @@ msgid ""
 "Type of variable. Use \"bool\" for a boolean, otherwise it is treated as a "
 "string"
 msgstr ""
-"Mainīgā tips. Lietojiet „bool“ loģiskajiem mainīgajiem, citādi tie tiek "
-"uztverti kā rindiņas mainīgie"
+"Mainīgā tips. Loģiskajam mainīgajam izmantojiet „bool“, citādi vērtība tiek "
+"uzskatīta par virkni"
 
 #: kreadconfig/kwriteconfig.cpp:36
 msgctxt "main|"
 msgid "Delete the designated key if enabled"
-msgstr "Ja ieslēgts dzēst paredzēto atslēgu"
+msgstr "Ja ieslēgts, dzēst norādīto atslēgu"
 
 #: kreadconfig/kwriteconfig.cpp:37
 msgctxt "notify|"
