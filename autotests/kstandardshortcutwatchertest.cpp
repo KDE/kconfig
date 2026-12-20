@@ -49,7 +49,7 @@ void KStandardShortcutWatcherTest::testSignal()
     QSKIP("KConfig is built without DBus on Windows");
 #endif
     QSignalSpy signalSpy(KStandardShortcut::shortcutWatcher(), &KStandardShortcut::StandardShortcutWatcher::shortcutChanged);
-    KStandardShortcut::saveShortcut(KStandardShortcut::Open, newShortcut);
+    QVERIFY(KStandardShortcut::trySaveShortcut(KStandardShortcut::Open, newShortcut));
     QTRY_COMPARE(signalSpy.count(), 1);
     const QList<QVariant> arguments = signalSpy.takeFirst();
     QCOMPARE(arguments[0].toInt(), KStandardShortcut::Open);
@@ -62,7 +62,7 @@ void KStandardShortcutWatcherTest::testDataUpdated()
     QSKIP("KConfig is built without DBus on Windows");
 #endif
     QSignalSpy signalSpy(KStandardShortcut::shortcutWatcher(), &KStandardShortcut::StandardShortcutWatcher::shortcutChanged);
-    // Writing manually to forego automatic update in saveShortcut()
+    // Writing manually to forego automatic update in trySaveShortcut()
     KConfigGroup group(KSharedConfig::openConfig(), QStringLiteral("Shortcuts"));
     group.writeEntry("Open", QKeySequence::listToString(newShortcut), KConfig::Global | KConfig::Notify);
     group.syncNow();
@@ -86,7 +86,7 @@ void KStandardShortcutWatcherTest::testRemovedShortcut()
         const auto oldShortcut = KStandardShortcut::shortcut(shandardShortcut);
         QVERIFY(oldShortcut != emptyShortcut);
 
-        KStandardShortcut::saveShortcut(shandardShortcut, emptyShortcut);
+        QVERIFY(KStandardShortcut::trySaveShortcut(shandardShortcut, emptyShortcut));
         // QTRY_* macros wait 5 seconds before checking. We're doing the wait
         // separately so that we don't need to get and verify in one line of code.
         QVERIFY(signalSpy.wait(std::chrono::seconds{5}));
@@ -112,7 +112,7 @@ void KStandardShortcutWatcherTest::testRemovedShortcut()
 
     // Verify change to empty with non-default being used first.
     const QKeySequenceList nonDefaultShortcut{QKeyCombination{Qt::KeyboardModifierMask, Qt::Key_Idiaeresis}};
-    KStandardShortcut::saveShortcut(shandardShortcut, nonDefaultShortcut);
+    QVERIFY(KStandardShortcut::trySaveShortcut(shandardShortcut, nonDefaultShortcut));
     QVERIFY(signalSpy.wait(std::chrono::seconds{5}));
     changeAndVerify();
 }

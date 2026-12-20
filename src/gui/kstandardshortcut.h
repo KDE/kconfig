@@ -312,10 +312,24 @@ KCONFIGGUI_EXPORT StandardShortcut findByName(const QString &name);
  */
 KCONFIGGUI_EXPORT QList<QKeySequence> hardcodedDefaultShortcut(StandardShortcut id);
 
+#if KCONFIGGUI_BUILD_DEPRECATED_SINCE(6, 34)
 /*!
  * Saves the new shortcut \a cut for standard accel \a id.
+ *
+ * \deprecated Since 6.34, use trySaveShortcut() instead.
  */
+KCONFIGGUI_DEPRECATED_VERSION(6, 34, "Use trySaveShortcut() instead")
 KCONFIGGUI_EXPORT void saveShortcut(StandardShortcut id, const QList<QKeySequence> &newShortcut);
+#endif
+
+/*!
+ * Saves the new shortcut \a newShortcut for standard accel \a id.
+ *
+ * Returns whether saving was successful.
+ *
+ * \since 6.34
+ */
+KCONFIGGUI_EXPORT bool trySaveShortcut(StandardShortcut id, const QList<QKeySequence> &newShortcut);
 
 /*!
  * Returns the appropriate category for the given StandardShortcut \a id.
