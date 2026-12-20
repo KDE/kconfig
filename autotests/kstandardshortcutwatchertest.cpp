@@ -72,7 +72,7 @@ void KStandardShortcutWatcherTest::testDataUpdated()
 
 void KStandardShortcutWatcherTest::testRemovedShortcut()
 {
-#ifndef WITH_QTDBUS
+#ifdef Q_OS_WIN
     QSKIP("KConfig is built without DBus on Windows");
 #endif
     static const auto shandardShortcut = KStandardShortcut::Help;
