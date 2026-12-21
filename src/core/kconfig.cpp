@@ -458,6 +458,7 @@ static bool writeConfigToBackend(const QByteArray &locale, KEntryMap &entries, b
     if (includeGlobals && writeGlobals) {
         const QString globalPath = *sGlobalFileName;
         KConfigIniBackend global(std::make_unique<KConfigIniBackendPathDevice>(globalPath));
+        global.createEnclosing();
         if (readWrite && !global.lock()) {
             qCWarning(KCONFIG_CORE_LOG) << "Couldn't lock global file:" << globalPath;
             ok = false;
