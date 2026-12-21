@@ -94,7 +94,6 @@ public:
      */
     void deleteGroup(const QString &group, WriteConfigFlags flags = Normal);
 
-#if KCONFIGCORE_BUILD_DEPRECATED_SINCE(6, 33)
     /*!
      * Syncs the configuration object that this group belongs to.
      *
@@ -102,11 +101,9 @@ public:
      * not overwritten. Note however, that this object is not automatically
      * updated with those changes.
      *
-     * \deprecated[6.33] Use syncNow() or syncLater() instead.
+     * Same as syncNow(). Use syncLater() to write without blocking.
      */
-    KCONFIGCORE_DEPRECATED_VERSION(6, 33, "Use syncNow() or syncLater()")
     virtual bool sync() = 0;
-#endif
 
     /*!
      * Writes all pending config changes to disk synchronously

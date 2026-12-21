@@ -114,10 +114,7 @@ public:
      */
     bool exists() const;
 
-#if KCONFIGCORE_BUILD_DEPRECATED_SINCE(6, 33)
-    KCONFIGCORE_DEPRECATED_VERSION(6, 33, "Use syncNow() or syncLater()")
     bool sync() override;
-#endif
 
     /*!
      * Writes all pending changes in the containing config to disk synchronously
