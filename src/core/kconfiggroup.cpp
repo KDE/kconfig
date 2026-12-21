@@ -572,7 +572,6 @@ bool KConfigGroup::exists() const
     return config()->hasGroup(d->fullName());
 }
 
-#if KCONFIGCORE_BUILD_DEPRECATED_SINCE(6, 33)
 bool KConfigGroup::sync()
 {
     Q_ASSERT_X(isValid(), "KConfigGroup::sync", "accessing an invalid group");
@@ -583,7 +582,6 @@ bool KConfigGroup::sync()
 
     return false;
 }
-#endif
 
 bool KConfigGroup::syncNow()
 {
