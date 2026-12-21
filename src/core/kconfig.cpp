@@ -489,12 +489,10 @@ static bool writeConfigToBackend(const QByteArray &locale, KEntryMap &entries, b
     return ok;
 }
 
-#if KCONFIGCORE_BUILD_DEPRECATED_SINCE(6, 33)
 bool KConfig::sync()
 {
     return syncNow();
 }
-#endif
 
 // One thread for all async writes, so they land in the order they were requested.
 // Never deleted, configs can still sync during static destruction.
