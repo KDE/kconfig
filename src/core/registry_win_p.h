@@ -5,6 +5,9 @@
 
     SPDX-License-Identifier: LGPL-2.0-or-later
 */
+
+#pragma once
+
 #include "kconfigdata_p.h"
 
 namespace WindowsRegistry
