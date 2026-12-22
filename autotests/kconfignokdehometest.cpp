@@ -19,6 +19,7 @@ class KConfigNoKdeHomeTest : public QObject
 
 private Q_SLOTS:
     void testNoKdeHome();
+    void testNoKdeHomeGlobal();
 };
 
 void KConfigNoKdeHomeTest::testNoKdeHome()
@@ -43,6 +44,22 @@ void KConfigNoKdeHomeTest::testNoKdeHome()
     QVERIFY(QFile::exists(configPath + QLatin1Char('/') + rcFile));
 
     // Cleanup
+    configDir.removeRecursively();
+}
+
+void KConfigNoKdeHomeTest::testNoKdeHomeGlobal()
+{
+    QStandardPaths::setTestModeEnabled(true);
+    const QString configPath = QStandardPaths::writableLocation(QStandardPaths::GenericConfigLocation);
+    QDir configDir(configPath);
+    QVERIFY(configDir.removeRecursively());
+    QVERIFY(!QFile::exists(configPath));
+
+    KConfigGroup group(KSharedConfig::openConfig(), QStringLiteral("Group"));
+    group.writeEntry("GlobalKey", "GlobalValue", KConfig::Global | KConfig::Persistent);
+    QVERIFY(group.syncNow());
+    QVERIFY(QFile::exists(configPath + QStringLiteral("/kdeglobals")));
+
     configDir.removeRecursively();
 }
 
