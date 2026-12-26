@@ -11,16 +11,16 @@ msgstr ""
 "Project-Id-Version: kwriteconfig\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-04-11 02:17+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.3\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 26.08.3\n"
 "X-Qt-Contexts: true\n"
 
 #: core/kconfig.cpp:1208
@@ -163,7 +163,7 @@ msgstr "&Iziet"
 #: gui/kstandardactions_p.h:74
 msgctxt "KStandardActions|"
 msgid "Quit application"
-msgstr "Iziet no programmas"
+msgstr "Iziet no lietotnes"
 
 #: gui/kstandardactions_p.h:76
 msgctxt "KStandardActions|"
@@ -886,7 +886,7 @@ msgstr "Tastatūras saīsnes"
 #: gui/kstandardshortcut.cpp:562
 msgctxt "KStandardShortcut|@action"
 msgid "Configure Application"
-msgstr "Konfigurēt programmu"
+msgstr "Konfigurēt lietotni"
 
 #: gui/kstandardshortcut.cpp:569
 msgctxt "KStandardShortcut|@action"
@@ -911,7 +911,7 @@ msgstr "Konfigurēt valodu…"
 #: gui/kstandardshortcut.cpp:597
 msgctxt "KStandardShortcut|@action"
 msgid "About Application"
-msgstr "Par programmu"
+msgstr "Par lietotni"
 
 #: gui/kstandardshortcut.cpp:604
 msgctxt "KStandardShortcut|@action"
@@ -1074,7 +1074,7 @@ msgstr "Ja ieslēgts, dzēst norādīto atslēgu"
 #: kreadconfig/kwriteconfig.cpp:37
 msgctxt "notify|"
 msgid "Notify applications of the change"
-msgstr "Par izmaiņām informēt programmas"
+msgstr "Par izmaiņām informēt lietotnes"
 
 #: kreadconfig/kwriteconfig.cpp:38
 msgctxt "main|"
