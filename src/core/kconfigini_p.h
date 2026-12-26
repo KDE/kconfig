@@ -16,7 +16,7 @@
 #include <QMutex>
 #include <QSharedData>
 
-#include <kconfigbase.h>
+#include "kconfigbase.h"
 #include <kconfigcore_export.h>
 
 #include <memory>

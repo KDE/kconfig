@@ -13,15 +13,15 @@
 #include <QUrl>
 
 #include "kconfig_core_log_settings.h"
+#include "ksharedconfig.h"
 #include <QCoreApplication>
-#include <ksharedconfig.h>
 #include <stdlib.h> // srand(), rand()
 #ifndef Q_OS_WIN
 #include <netdb.h>
 #include <unistd.h>
 #endif
 
-#include <kconfiggroup.h>
+#include "kconfiggroup.h"
 
 #include <QMutexLocker>
 #include <QRecursiveMutex>

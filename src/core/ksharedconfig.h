@@ -9,8 +9,8 @@
 #ifndef KSHAREDCONFIG_H
 #define KSHAREDCONFIG_H
 
+#include "kconfig.h"
 #include <QExplicitlySharedDataPointer>
-#include <kconfig.h>
 
 /*!
  * \class KSharedConfig

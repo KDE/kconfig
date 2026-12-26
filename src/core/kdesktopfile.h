@@ -7,7 +7,7 @@
 #ifndef KDESKTOPFILE_H
 #define KDESKTOPFILE_H
 
-#include <kconfig.h>
+#include "kconfig.h"
 
 class KConfigGroup;
 class KDesktopFileAction;

@@ -9,8 +9,8 @@
 
 #include <QIODevice>
 
+#include "kconfigskeleton.h"
 #include <kconfiggroup.h>
-#include <kconfigskeleton.h>
 #include <ksharedconfig.h>
 
 #include <kconfiggui_export.h>

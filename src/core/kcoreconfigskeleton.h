@@ -12,8 +12,8 @@
 
 #include <kconfigcore_export.h>
 
-#include <kconfiggroup.h>
-#include <ksharedconfig.h>
+#include "kconfiggroup.h"
+#include "ksharedconfig.h"
 
 #include <QDate>
 #include <QHash>
