@@ -596,7 +596,7 @@ msgstr "Tanlanganni qöyiş"
 #: gui/kstandardshortcut.cpp:134
 msgctxt "KStandardShortcut|@action"
 msgid "Select All"
-msgstr "Yangi jild"
+msgstr "Barçasini tanlaş"
 
 #: gui/kstandardshortcut.cpp:141
 msgctxt "KStandardShortcut|@action"
@@ -831,7 +831,7 @@ msgstr "Böyiga moslaş"
 #: gui/kstandardshortcut.cpp:508
 msgctxt "KStandardShortcut|@action"
 msgid "Zoom"
-msgstr "Massştab"
+msgstr "Masştab"
 
 #: gui/kstandardshortcut.cpp:509
 msgctxt "KStandardShortcut|@action"
@@ -962,7 +962,7 @@ msgstr "Foydalanuvçi moslama fayllarini yangilaş uçun KDE vositasi"
 #: kconf_update/kconf_update.cpp:370
 msgctxt "main|"
 msgid "Keep output results from scripts"
-msgstr "Skriptlardan çiqgan natijalarni saqlaş"
+msgstr "Skriptlardan çiqqan natijalarni saqlaş"
 
 #: kconf_update/kconf_update.cpp:373
 msgctxt "main|"
